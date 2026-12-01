@@ -1,6 +1,6 @@
 # Rénov'Fermetures — Plan d'action « plus d'appels et de devis » (v2)
 *https://www.renovfermetures.fr · Menuiserie extérieure · Angers + 40 km · 1er décembre 2026*
-*v2 = v1 relue de façon critique : faits corrigés, score supprimé, priorités réordonnées, modèle de retour chiffré, limites explicites. La v1 reste dans l'historique git.*
+*v2.1 (ajout §2 bis : analyse technique, structure et contenu approfondie). v2 = v1 relue de façon critique : faits corrigés, score supprimé, priorités réordonnées, modèle de retour chiffré, limites explicites. La v1 reste dans l'historique git.*
 
 ---
 
@@ -44,7 +44,46 @@
 | 🔴 | Aucun formulaire sur les pages produits ; un seul formulaire de 7 champs sur /contact/ | Crawl | Vérifié |
 | 🟠 | ≈ 9 avis Google (4,3/5) contre 74 à 336 chez les concurrents | Annuaires et sites tiers | **Fiabilité moyenne** (notes relayées ou affichées par les concurrents eux-mêmes) |
 | 🟠 | NAP incohérent : 10 contre 7 rue Vaucanson selon les sources | Annuaires | À confirmer sur chaque fiche |
+| 🔴 | **Pages de 3,1 Mo de HTML** : les 4 pages matériaux de fenêtres (PVC, alu, bois, polymère) pèsent ~3,1 Mo chacune, dont ~2,9 Mo d'images encodées en base64 dans des icônes SVG Elementor (widget « Icône »). Portes de garage 1,3 Mo, portails 1,5 Mo, Fenêtres 1,1 Mo, volets battants 0,8 Mo, stores 0,8 Mo. Une page normale : 170–250 Ko | Mesure directe | Vérifié — voir §2 bis |
+| 🔴 | **Lien de menu cassé** : « Fenêtres en Bois » pointe vers la page PVC → la page Bois n'est pas accessible depuis le menu | Mesure directe | Vérifié |
 | 🟡 | Menu pointant vers des URLs redirigées ; `/maintenance-temporaire/` dans le sitemap ; page de pièce jointe indexable ; 47 images sans `alt` ; schema `Organization` générique | Crawl | Vérifié ; effet mineur sur les appels |
+
+---
+
+## 2 bis. Technique, structure et contenu — analyse approfondie (ajout v2.1)
+
+> La v2 traitait ces sujets comme secondaires sans les avoir creusés : c'était une erreur. Voici l'analyse page par page.
+
+### Technique
+| Constat | Mesure | Correctif | Effort |
+|---|---|---|---|
+| **Images en base64 dans des SVG** (widget Icône Elementor contenant une photo) | 4 pages à 3,1 Mo de HTML ; 6 autres entre 0,75 et 1,5 Mo | Remplacer ces widgets par des widgets Image (WebP, `loading="lazy"`, dimensions) : HTML ramené à ~200 Ko | 1–2 h |
+| Logo chargé 3 fois en `fetchpriority="high"` (en-têtes desktop, mobile, sticky) | Accueil | Une seule priorité haute (le logo visible) ; aucune pour les autres | 15 min |
+| 37–40 fichiers CSS (385 Ko) et 18 fichiers JS (829 Ko), 5 scripts bloquants dans le `<head>` | Accueil, Fenêtres | Elementor : « Chargement CSS amélioré », « DOM optimisé », désactiver les widgets inutilisés ; plugin de cache/minification avec report du JS (à tester page par page) | 2–4 h |
+| Google Fonts chargées depuis Google | Toutes pages | Elementor → « Charger les polices Google localement » (performance + RGPD) | 10 min |
+| Images lourdes (jusqu'à 240 Ko, JPG) | Accueil 1,8 Mo d'images | WebP/AVIF à la taille d'affichage | 1 h |
+| Core Web Vitals réels inconnus | PageSpeed inaccessible ici | Mesurer dans PageSpeed Insights / Search Console avant et après | 15 min |
+
+*Pourquoi ça compte pour les appels* : sur mobile en 4G, 3 Mo de HTML avant le premier affichage, c'est plusieurs secondes d'écran blanc sur **les pages produits les plus vendeuses**. L'effet attendu est surtout sur le **taux de conversion et le rebond** ; l'effet sur le classement Google existe mais est secondaire.
+
+### Structure
+- 🔴 Lien de menu « Fenêtres en Bois » → page PVC (à corriger) ; liens du menu vers les URLs finales (6 redirections internes).
+- 🟠 Pas de rubrique **Réalisations** ni **Prix/Conseils** dans le menu : les deux contenus les plus demandés par les prospects n'ont pas de place.
+- 🟠 Maillage : les pages produits ne renvoient pas vers des chantiers du même produit ; à créer (produit → réalisations → produit + contact).
+- 🟡 Hiérarchie d'URLs hétérogène (fenêtres et volets avec sous-pages, le reste à plat ; `poseur-de-stores-bannes-…` contre `pergolas-sur-mesure-…`) : **ne pas changer les URLs** (risque > bénéfice), seulement corriger les liens.
+- 🟡 Balisage des titres : les sur-titres « [ FAQ - … ] » sont des H2 ; « Notre meilleure publicité… » est un H2 répété avec les mêmes avis sur 9 pages → sur-titres en paragraphe stylé, avis spécifiques au produit de la page.
+
+### Contenu
+- 🟢 Pas de contenu dupliqué : les pages produits partagent peu de phrases (8 sur ~30), 61 questions FAQ toutes différentes.
+- 🔴 **Contenu argumentaire mais sans faits vérifiables** : « choix n°1 », « isolation performante », « garantie exceptionnelle »… sans coefficient Uw/Sw, épaisseur, vitrage, affaiblissement acoustique, durée de garantie en années, fabricant (seul Wizeo est cité pour les volets), délai de fabrication et de pose, fourchette de prix. Or ce sont ces faits qui **rassurent le prospect** et que **les IA citent** (seule tactique GEO validée expérimentalement : chiffres et sources). → Un tableau « caractéristiques & garanties » par page.
+- 🟠 Pages manquantes à forte intention commerciale :
+  1. Portes-fenêtres et baies coulissantes / à galandage (citées dans le schema, aucune page) — panier élevé ;
+  2. Fenêtres mixtes bois-alu (une réalisation existe déjà) ;
+  3. Dépannage / réparation de volets roulants et portes de garage, y compris pour les non-clients (requêtes urgentes = appels) ;
+  4. Motorisation (volets, portails, Somfy ou marque utilisée) ;
+  5. Réalisations (hub + une page par chantier), Prix (3 pages), Secteur protégé / ABF (cf. phase 4).
+- 🟡 Méta-descriptions de l'accueil et de /entreprise/ quasi identiques (« …Découvrez l'histoire de… » sur l'accueil) ; titres sans la marque ni bénéfice → ex. « Fenêtres PVC sur mesure à Angers – Devis sous 48 h | Rénov'Fermetures ».
+- 🟡 Coquilles visibles : « Personnalisations totale », « clotûre », « L' Aluminium », « quelques un de nos chantiers ».
 
 ---
 
@@ -55,6 +94,7 @@
 2. **« Depuis 1997 »** : garder ou reformuler selon la réponse Q2. Sans base juridique, préférer « l'équipe et le savoir-faire » à « l'entreprise depuis 1997 ».
 3. **Numéro unique** en lien `tel:` partout (en-tête, CTA, pied de page, schema). Supprimer les autres numéros. Aligner la fiche Google et PagesJaunes.
 4. **Mesure** : événements GTM `clic_tel` / `envoi_formulaire` → GA4 ; vérifier Consent Mode v2 dans CookieAdmin ; activer le suivi des appels de la fiche Google. Exploiter **Microsoft Clarity, déjà installé** : regarder 20 enregistrements mobiles pour voir où les visiteurs abandonnent.
+4 bis. **Technique express (≈ 3 h)** : supprimer les images base64 des widgets Icône (10 pages), corriger le lien « Fenêtres en Bois », liens du menu vers les URLs finales, polices Google en local, logo prioritaire unique. Mesurer PageSpeed mobile avant/après.
 5. **Appels manqués** : renvoi d'appel ou SMS automatique « Nous sommes sur chantier, rappel avant 18 h » + rappel garanti le jour même. *Souvent le meilleur retour pour le moins d'effort chez un artisan ; à confirmer avec Q4.*
 
 ### Phase 2 — Capter (semaines 2 à 4, environ 2 j)
@@ -74,6 +114,8 @@
     - **budget modulé selon le carnet de commandes** : réduit au-delà de 8 semaines de travail, augmenté en dessous de 4.
 11. **Réalisations en pages** : 2 par mois (commune, produit, avant/après, délai, fourchette de prix, avis du client).
 12. **Pages prix** : fenêtre posée, porte de garage, pergola bioclimatique, avec les vraies fourchettes de l'entreprise.
+12 bis. **Enrichir les 13 pages produits** : tableau caractéristiques & garanties (chiffres fabricant), avis clients propres au produit, liens vers les réalisations du même produit ; titres et méta-descriptions réécrits ; coquilles corrigées.
+12 ter. **Créer les pages manquantes** par ordre de valeur : portes-fenêtres & baies coulissantes → dépannage volets/portes de garage → mixte bois-alu → motorisation. Ajouter « Réalisations » et « Prix & conseils » au menu.
 
 **Décision fin du mois 4** : un client signé via Google Ads coûte-t-il moins de 20 % de la marge d'un chantier ? Si oui, on garde ou on augmente le budget. Sinon, on arrête ou on restructure.
 
