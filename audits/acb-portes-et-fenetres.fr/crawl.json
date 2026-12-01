@@ -1,0 +1,1369 @@
+{
+  "site": "https://acb-portes-et-fenetres.fr/",
+  "date": "2026-12-01",
+  "http_vers_https": false,
+  "robots_txt_present": true,
+  "bots": {
+    "GPTBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "OAI-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ChatGPT-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "PerplexityBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Perplexity-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ClaudeBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Google-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Applebot-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "CCBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bytespider": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "meta-externalagent": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "MistralAI-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bingbot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Googlebot": {
+      "regle_appliquee": "Googlebot",
+      "bloque_tout": false
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://acb-portes-et-fenetres.fr/sitemap_index.xml",
+      "nb_loc": 5,
+      "index": true
+    }
+  ],
+  "llms_txt": false,
+  "pages": [
+    {
+      "url": "https://acb-portes-et-fenetres.fr/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/",
+      "statut": 200,
+      "temps_s": 0.15,
+      "redirections": 0,
+      "profondeur": 0,
+      "x_robots_tag": "",
+      "title": "Pose porte et fenêtre à Angers devis gratuit | Menuisier RGE",
+      "title_len": 60,
+      "meta_description": "Installation de porte d’entrée et fenêtres à Angers. Pose sur mesure de menuiseries de qualité en alu, bois et PVC. Devis gratuit, prix compétitifs.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/",
+      "h1": [
+        "Menuisier RGE installateur à Angers Portes et fenêtres dans le 49"
+      ],
+      "h2": [
+        "ACB Portes & Fenêtres",
+        "Menuisier installateur à Angers",
+        "Spécialiste de la pose de portes et fenêtres, à Angers dans le Maine-et-Loire",
+        "Nos réalisations",
+        "Avis clients",
+        "Restons connectés",
+        "Nos actualités",
+        "Un gage de qualité",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1441,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "SearchAction",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 57,
+      "images_sans_alt": 35,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/fenetres/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/fenetres/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Fenêtres à Angers, pose artisan, devis gratuit PVC alu bois",
+      "title_len": 59,
+      "meta_description": "Installation de fenêtres PVC, alu, bois et mixtes à Angers et 49. Prix compétitifs, devis gratuit pour pose ou remplacement. Service rapide et soigné.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/fenetres/",
+      "h1": [
+        "Fenêtres"
+      ],
+      "h2": [
+        "INSTALLATION DE FENÊTRE PVC, FENÊTRE ALU, FENÊTRE BOIS ET MIXTE À ANGERS",
+        "POSE DE FENÊTRES PVC",
+        "POSE DE FENÊTRES MIXTE PVC/ALUMINIUM À ANGERS",
+        "POSE DE FENÊTRES MIXTE BOIS/ALUMINIUM",
+        "POSE DE FENÊTRES A STORE INTÉGRÉ",
+        "POSE DE FENÊTRES BOIS",
+        "Marque de fenêtre n°1 en Europe",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1080,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 51,
+      "images_sans_alt": 29,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/portes/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/portes/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de porte d’entrée bois, alu et PVC Angers Devis gratuit",
+      "title_len": 60,
+      "meta_description": "Installation de porte d’entrée esthétique, sécurisée à Angers et Maine-et-Loire. Portes PVC, bois, aluminium, mixte de qualité pour tous les budgets.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/portes/",
+      "h1": [
+        "Portes"
+      ],
+      "h2": [
+        "POSE DE PORTE D’ENTRÉE, PORTE PVC, PORTE ALU À ANGERS",
+        "PORTE D'ENTRÉE PVC ET MIXTE PVC/ALUMINUM",
+        "PORTE MIXTE BOIS/ALUMINUM",
+        "Porte haut de gamme en aluminium",
+        "PORTE BOIS",
+        "Porte palière",
+        "Internorm, marque de fenêtres numéro 1 en Europe",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 863,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 44,
+      "images_sans_alt": 27,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/volets/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/volets/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de volets Angers | Intérieurs extérieurs, devis gratuit",
+      "title_len": 60,
+      "meta_description": "Installation de volets roulants, battants, coulissants, motorisés et manuels à Angers et 49. Artisan RGE, prix compétitifs, travail soigné.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/volets/",
+      "h1": [
+        "Volets"
+      ],
+      "h2": [
+        "Pose de volets à Angers et Maine-et-Loire",
+        "Pose de volets battants",
+        "Pose de volets coulissants à Angers",
+        "Pose de volets roulants",
+        "Stores",
+        "Brise soleil orientable (BSO)",
+        "Pourquoi installer des volets à Angers ?",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1393,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 46,
+      "images_sans_alt": 26,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/porte-de-garage/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/porte-de-garage/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte de garage à Angers : devis gratuit à prix attractif",
+      "title_len": 57,
+      "meta_description": "Pose de porte de garage à Angers et 49. Prix compétitifs, devis gratuit porte de garage sectionnelle ou basculante. Travail rapide et soigné.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/porte-de-garage/",
+      "h1": [
+        "Installation de porte de garage"
+      ],
+      "h2": [
+        "Pose de porte de garage en Maine-et-Loire (49)",
+        "Nos solutions de portes de garage : sur-mesure et de haute qualité",
+        "Sécurité, isolation et motorisation : nos priorités",
+        "Pourquoi changer ou installer une porte de garage à Angers ?",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 932,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 29,
+      "images_sans_alt": 20,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/portail-cloture/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/portail-cloture/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de portail à Angers & 49 | Prix attractif devis gratuit",
+      "title_len": 60,
+      "meta_description": "Installation de portail à Angers et en Maine et Loire. Optez pour la qualité française en alu avec la marque Tschoeppé. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/portail-cloture/",
+      "h1": [
+        "Portail à Angers"
+      ],
+      "h2": [
+        "Installation de portail à Angers et dans le Maine-et-Loire",
+        "Installation d'un portail",
+        "Pose de portail battant en Maine-et-Loire",
+        "Portail coulissant : confort et espace",
+        "Portail coulissant autoporté : élégant et pratique",
+        "Portail motorisé",
+        "Une pose réalisée par des professionnels",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1129,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 40,
+      "images_sans_alt": 27,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/carport-pergola/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/carport-pergola/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Installation de carport et pergola en Maine et Loire - ACB",
+      "title_len": 58,
+      "meta_description": "ACB installe votre carport et pergola au sein de votre maison. Optez pour des produits français de qualité avec la marque Tschoeppe. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/carport-pergola/",
+      "h1": [
+        "Carport et pergola"
+      ],
+      "h2": [
+        "Installation de carport et pergola à Angers et dans le Maine-et-Loire",
+        "Installation d'un carport dans votre maison à Angers ou Maine-et-Loire",
+        "Installation de pergola en aluminium à Angers et Maine-et-Loire",
+        "Pourquoi faire confiance à ACB pour la pose de carport et pergola de la marque Tschoeppé ?",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 733,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 29,
+      "images_sans_alt": 21,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/nos-realisations/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/nos-realisations/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Nos réalisations - Des opportunités à ne pas manquer !",
+      "title_len": 54,
+      "meta_description": "Les experts ACB Portes et fenêtres sont des spécialistes de la rénovation et réalisent tout type de pose sur Angers et dans le Maine et Loire.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/nos-realisations/",
+      "h1": [
+        "NOS RÉALISATIONS"
+      ],
+      "h2": [
+        "Filtrer",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 351,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 32,
+      "images_sans_alt": 15,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/notre-entreprise/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/notre-entreprise/",
+      "statut": 200,
+      "temps_s": 0.13,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Notre entreprise - Des opportunités à ne pas manquer !",
+      "title_len": 54,
+      "meta_description": "ACB Portes et fenêtres, c'est une équipe d'experts en menuiserie, aménagement, rénovations et constructions neuves sur Angers et dans le 49.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/notre-entreprise/",
+      "h1": [
+        "Notre entreprise"
+      ],
+      "h2": [
+        "Notre raison d'être",
+        "Nos partenaires",
+        "Un gage de qualité",
+        "Découvrez tous nos produits",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1023,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 36,
+      "images_sans_alt": 32,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/porte-paliere/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/porte-paliere/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de porte palière sécurisée à Angers, devis gratuit",
+      "title_len": 55,
+      "meta_description": "Découvrez cette installation de porte palière à Angers signée ACB. Et demandez votre devis gratuit pour vos poses de portes dans le 49.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/porte-paliere/",
+      "h1": [
+        "Installation de porte palière à Angers"
+      ],
+      "h2": [
+        "À propos de cette installation de porte d’entrée d’appartement à Angers",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 580,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/porte-entree-bois-beaucouze/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/porte-entree-bois-beaucouze/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte en bois à Beaucouzé sur mesure par artisan RGE",
+      "title_len": 52,
+      "meta_description": "Pose de porte en bois à Beaucouzé, fabrication Atulam à l'identique de l'ancienne. Pose soignée, devis gratuit. Menuisier RGE en Maine-et-Loire.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/porte-entree-bois-beaucouze/",
+      "h1": [
+        "Pose de porte d’entrée en bois à Beaucouzé"
+      ],
+      "h2": [
+        "Une installation de porte en bois à Beaucouzé à l’identique",
+        "Demandez votre devis gratuit porte en bois à Beaucouzé",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 1021,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/cloture-bouchemaine/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/cloture-bouchemaine/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de clôture à Bouchemaine : panneaux alu sur mesure",
+      "title_len": 55,
+      "meta_description": "Découvrez ce projet de clôture à Bouchemaine signé ACB. Clôturage en panneaux occultants Tschoeppé. Demandez votre devis gratuit.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/cloture-bouchemaine/",
+      "h1": [
+        "Installation de clôture à Bouchemaine"
+      ],
+      "h2": [
+        "À propos de cette pose de clôture à Bouchemaine signée ACB",
+        "Création de clôture à Bouchemaine avec ACB",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 645,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/portail-murs-erigne/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/portail-murs-erigne/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de portail à Mûrs-Erigné : sur mesure, motorisé...",
+      "title_len": 55,
+      "meta_description": "Envie d'un portail à Mûrs-Erigné ? Découvrez cette pose d'un modèle en aluminium Héritage de fabrication française. Devis gratuit dans tout le 49.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/portail-murs-erigne/",
+      "h1": [
+        "Portail à Mûrs-Erigné"
+      ],
+      "h2": [
+        "À propos de cette pose de portail à Mûrs-Erigné",
+        "Devis portail à Mûrs-Erigné : demandez le vôtre gratuitement",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 681,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/portail-beaucouze/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/portail-beaucouze/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de portail à Beaucouzé sur mesure, motorisé",
+      "title_len": 48,
+      "meta_description": "Découvrez cette installation de portail à Beaucouzé. Magnifique modèle moderne motorisé, gris anthracite, coulissant et autoportant. Devis gratuit.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/portail-beaucouze/",
+      "h1": [
+        "Portail à Beaucouzé coulissant autoportant"
+      ],
+      "h2": [
+        "À propos de ce portail installé à Beaucouzé",
+        "Installation de portail à Beaucouzé avec ACB",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 594,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/portail-bouchemaine/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/portail-bouchemaine/",
+      "statut": 200,
+      "temps_s": 0.13,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Portail à Bouchemaine, coulissant, sur mesure et motorisé",
+      "title_len": 57,
+      "meta_description": "Découvrez cette installation de portail à Bouchemaine signée ACB, modèle coulissant. Pose de portails en alu sur mesure, motorisés. Devis gratuit.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/portail-bouchemaine/",
+      "h1": [
+        "Installation de portail à Bouchemaine"
+      ],
+      "h2": [
+        "À propos de cette installation de portail à Bouchemaine",
+        "Pose de portail dans le 49 avec ACB",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 664,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 18,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/journees-portes-ouvertes/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/#actualites",
+      "statut": 200,
+      "temps_s": 0.25,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose porte et fenêtre à Angers devis gratuit | Menuisier RGE",
+      "title_len": 60,
+      "meta_description": "Installation de porte d’entrée et fenêtres à Angers. Pose sur mesure de menuiseries de qualité en alu, bois et PVC. Devis gratuit, prix compétitifs.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/",
+      "h1": [
+        "Menuisier RGE installateur à Angers Portes et fenêtres dans le 49"
+      ],
+      "h2": [
+        "ACB Portes & Fenêtres",
+        "Menuisier installateur à Angers",
+        "Spécialiste de la pose de portes et fenêtres, à Angers dans le Maine-et-Loire",
+        "Nos réalisations",
+        "Avis clients",
+        "Restons connectés",
+        "Nos actualités",
+        "Un gage de qualité",
+        "Nous trouver",
+        "Des questions ? Un projet ?"
+      ],
+      "mots_html_brut": 1441,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "SearchAction",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 57,
+      "images_sans_alt": 35,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/modernite-elegance-et-confort-pour-cette-belle-facade-angevine/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/modernite-elegance-et-confort-pour-cette-belle-facade-angevine/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de menuiseries Internorm PVC/Aluminium KV 350",
+      "title_len": 50,
+      "meta_description": "Installation de fenêtres Internorm PVC/Aluminium KV 350, avec un élégant contraste : blanc à l’intérieur et gris noir à l’extérieur. Devis gratuit.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/modernite-elegance-et-confort-pour-cette-belle-facade-angevine/",
+      "h1": [
+        "Modernité, élégance et confort pour cette belle façade Angevine !"
+      ],
+      "h2": [
+        "À voir aussi"
+      ],
+      "mots_html_brut": 369,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 16,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/degre-heure-confort-ete-volets/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/degre-heure-confort-ete-volets/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Degré-Heure RE2020 et confort d'été : le rôle des volets",
+      "title_len": 56,
+      "meta_description": "Comprendre l'indicateur DH de la RE2020 en Maine-et-Loire : pourquoi les volets pèsent sur le score et comment rester sous 350 DH.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/degre-heure-confort-ete-volets/",
+      "h1": [
+        "Degré-Heure (DH) et confort d’été RE 2020 : comment les volets font baisser votre score"
+      ],
+      "h2": [
+        "L’essentiel en 30 secondes",
+        "Confort d’été RE 2020 : de quoi s’agit-il ?",
+        "Degré Heure (DH) en Maine-et-Loire : explication simple",
+        "Pourquoi votre volet compte plus que votre isolation dans le calcul du DH",
+        "Volet roulant, battant, BSO : lequel réduit le plus le DH ?",
+        "Volet manuel ou automatisé ?",
+        "Le piège à éviter",
+        "Ce que cela change pour un projet à Angers et en Maine-et-Loire",
+        "Neuf, extension, rénovation : à quel moment le DH s’applique-t-il ?",
+        "FAQ DH et volets",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 2180,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 21,
+      "images_sans_alt": 13,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/present-au-salon-de-lhabitat-angers/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/present-au-salon-de-lhabitat-angers/",
+      "statut": 200,
+      "temps_s": 0.13,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "ACB Portes et Fenêtres au Salon de l'Habitat d'Angers",
+      "title_len": 53,
+      "meta_description": "Le Salon de l’Habitat d’Angers approche… ACB Portes et Fenêtres vous donne rendez-vous au stand 36 – Grand Palais – Allée F-G.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/present-au-salon-de-lhabitat-angers/",
+      "h1": [
+        "PRESENT AU SALON DE L’HABITAT – ANGERS"
+      ],
+      "h2": [
+        "À voir aussi"
+      ],
+      "mots_html_brut": 418,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 16,
+      "images_sans_alt": 14,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/comment-etre-en-securite-maison/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/comment-etre-en-securite-maison/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Quelles mesures prendre pour prévenir les cambriolages",
+      "title_len": 54,
+      "meta_description": "Fenêtres, portes, baies vitrées : découvrez les points faibles de votre maison et les normes RC1, RC2, RC3 pour améliorer la sécurité.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/comment-etre-en-securite-maison/",
+      "h1": [
+        "Comment être en sécurité dans sa maison"
+      ],
+      "h2": [
+        "Où se situent vraiment les failles de sécurité de votre maison",
+        "Porte blindée : quand le renforcement ne suffit plus",
+        "Combien de temps résiste réellement votre porte ou fenêtre actuelle",
+        "Les normes qui font la vraie différence : RC1, RC2, RC3 et certification A2P",
+        "Ferrures renforcées, vitrage feuilleté, cylindre haute sécurité : ce qui bloque vraiment un cambrioleur",
+        "Sécuriser sans alarme ni abonnement : est-ce vraiment suffisant ?",
+        "L’impact de vos menuiseries de sécurité sur votre assurance habitation",
+        "FAQ",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 2499,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 22,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/comice-agricole-bazouges-cre-sur-loir/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/comice-agricole-bazouges-cre-sur-loir/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "ACB au COMICE AGRICOLE de BAZOUGES CRE SUR LOIR",
+      "title_len": 47,
+      "meta_description": "ACB sera de la partie au comice agrigole de BAZOUGES CRE SUR LOIR fin août 2026. Venez nous rencontrer !",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/comice-agricole-bazouges-cre-sur-loir/",
+      "h1": [
+        "COMICE AGRICOLE – BAZOUGES CRE SUR LOIR"
+      ],
+      "h2": [
+        "À voir aussi"
+      ],
+      "mots_html_brut": 230,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 17,
+      "images_sans_alt": 15,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/rendre-piece-plus-lumineuse/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/rendre-piece-plus-lumineuse/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Comment améliorer la luminosité d'une pièce ?",
+      "title_len": 45,
+      "meta_description": "Comment rendre une pièce plus lumineuse ? Astuces déco, choix des menuiseries et solutions pour maximiser la lumière naturelle.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/rendre-piece-plus-lumineuse/",
+      "h1": [
+        "Comment rendre une pièce plus lumineuse ?"
+      ],
+      "h2": [
+        "Pourquoi une pièce manque de lumière ? Problème d’orientation ?",
+        "Les astuces pour améliorer la luminosité d’une pièce sans toucher aux fenêtres",
+        "Le paradoxe du triple vitrage : plus isolant, mais aussi plus lumineux",
+        "Quelles menuiseries choisir pour maximiser la lumière naturelle ?",
+        "Les avantages d’une fenêtre grande dimension au-delà de la luminosité",
+        "Agrandir une fenêtre existante : ce qu’il faut vérifier avant de se lancer",
+        "FAQ",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 2409,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 23,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/quel-volet-choisir-contre-chaleur-canicule/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/quel-volet-choisir-contre-chaleur-canicule/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Volet et chaleur : comment choisir pour éviter la surchauffe",
+      "title_len": 60,
+      "meta_description": "Canicule en vue ? Découvrez quel volet choisir pour bloquer la chaleur sans perdre en luminosité. Conseils d'experts ACB (49) pour votre confort.",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/quel-volet-choisir-contre-chaleur-canicule/",
+      "h1": [
+        "Quel volet anti canicule choisir pour mieux maîtriser la chaleur en été ?"
+      ],
+      "h2": [
+        "Pourquoi une maison surchauffe l’été ?",
+        "Quels volets choisir pour se protéger de la chaleur sans perdre en luminosité",
+        "Les volets extérieurs sont efficaces, mais il y a mieux",
+        "Quelles menuiseries choisir pour une protection solaire intégrée",
+        "Les avantages d’une fenêtre à store intégré au-delà de la protection thermique",
+        "Volet roulant, store extérieur ou fenêtre à store intégré : lequel choisir selon votre situation",
+        "FAQ",
+        "À voir aussi"
+      ],
+      "mots_html_brut": 2787,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 24,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/une-entree-sublimee-par-le-savoir-faire-francais/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/une-entree-sublimee-par-le-savoir-faire-francais/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée en bois Romance, savoir-faire français",
+      "title_len": 53,
+      "meta_description": "Nous avons eu le plaisir de réaliser la pose d'une porte d'entrée en bois exotique – modèle Romance, fabriquée par Atulam, fabricant français reconnu pour la",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/une-entree-sublimee-par-le-savoir-faire-francais/",
+      "h1": [
+        "Une entrée sublimée par le savoir-faire français !"
+      ],
+      "h2": [
+        "À voir aussi"
+      ],
+      "mots_html_brut": 409,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 17,
+      "images_sans_alt": 13,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://acb-portes-et-fenetres.fr/ventes-privees-exceptionnelles/",
+      "url_finale": "https://acb-portes-et-fenetres.fr/ventes-privees-exceptionnelles/",
+      "statut": 200,
+      "temps_s": 0.12,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Ventes privées exceptionnelles : portes et fenêtres",
+      "title_len": 51,
+      "meta_description": "🟠Deux jours seulement pour profiter d'offres exclusives !",
+      "meta_robots": "follow, index, noarchive, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://acb-portes-et-fenetres.fr/ventes-privees-exceptionnelles/",
+      "h1": [
+        "VENTES PRIVÉES EXCEPTIONNELLES"
+      ],
+      "h2": [
+        "À voir aussi"
+      ],
+      "mots_html_brut": 348,
+      "jsonld_types": [
+        "BlogPosting",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "HomeAndConstructionBusiness",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": false,
+      "images": 17,
+      "images_sans_alt": 13,
+      "telephones": [
+        "02 41 20 60 20"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    }
+  ],
+  "synthese": {
+    "pages_crawlees": 25,
+    "pages_html_200": 25,
+    "erreurs_4xx_5xx": [],
+    "pages_redirigees": [
+      "https://acb-portes-et-fenetres.fr/journees-portes-ouvertes/"
+    ],
+    "noindex": [],
+    "sans_title": [],
+    "title_trop_long": [],
+    "titles_dupliques": [
+      "Pose porte et fenêtre à Angers devis gratuit | Menuisier RGE"
+    ],
+    "sans_meta_description": [],
+    "h1_absent_ou_multiple": [],
+    "contenu_mince_<300_mots": [
+      "https://acb-portes-et-fenetres.fr/comice-agricole-bazouges-cre-sur-loir/"
+    ],
+    "sans_donnees_structurees": [],
+    "types_schema": [
+      [
+        "ImageObject",
+        47
+      ],
+      [
+        "ListItem",
+        46
+      ],
+      [
+        "PostalAddress",
+        38
+      ],
+      [
+        "BreadcrumbList",
+        23
+      ],
+      [
+        "Person",
+        19
+      ],
+      [
+        "WebPage",
+        19
+      ],
+      [
+        "WebSite",
+        19
+      ],
+      [
+        "HomeAndConstructionBusiness",
+        19
+      ],
+      [
+        "Organization",
+        19
+      ],
+      [
+        "Place",
+        19
+      ],
+      [
+        "Article",
+        10
+      ],
+      [
+        "BlogPosting",
+        9
+      ],
+      [
+        "SearchAction",
+        2
+      ]
+    ],
+    "images_sans_alt": 455,
+    "telephones_trouves": [
+      "02 41 20 60 20"
+    ],
+    "pages_avec_lien_tel": 25,
+    "temps_moyen_s": 0.13,
+    "profondeur_max": 1
+  }
+}

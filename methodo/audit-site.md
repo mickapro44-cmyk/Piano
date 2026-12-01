@@ -9,6 +9,13 @@
 - Objectifs mesurables : appels, formulaires, RDV, ventes, visites magasin.
 - Accès possibles : Search Console, GA4, GBP, Google Ads, Bing Webmaster Tools, CMS.
 - Historique : refonte, migrations, chutes de trafic (croiser avec les dates des updates Google).
+- **Vérifications légales systématiques** (leçon de l'audit renovfermetures.fr, 12/2026) :
+  - Registre : `https://recherche-entreprises.api.gouv.fr/search?q=<nom>` → SIREN, date de création,
+    reprise ou nouvelle entité, procédure collective (une liquidation de l'ancienne entité pollue
+    les annuaires et les réponses IA).
+  - RGE : `https://data.ademe.fr/data-fair/api/v1/datasets/6x4i1u8yqh1sfhis83l1gw6f/lines?q=<SIREN ou SIRET>`
+    → toute mention « RGE » sur le site doit être prouvée (risque de pratique commerciale trompeuse).
+  - Cohérence entre les mentions légales et le SIREN réel.
 
 ## 1. Technique & indexabilité — 20 pts
 | Critère | Pts | Comment vérifier |

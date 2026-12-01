@@ -1,0 +1,1691 @@
+{
+  "site": "https://www.renovfermetures.fr/",
+  "date": "2026-12-01",
+  "http_vers_https": false,
+  "robots_txt_present": true,
+  "bots": {
+    "GPTBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "OAI-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ChatGPT-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "PerplexityBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Perplexity-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ClaudeBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Google-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Applebot-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "CCBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bytespider": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "meta-externalagent": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "MistralAI-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bingbot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Googlebot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://www.renovfermetures.fr/sitemap_index.xml",
+      "nb_loc": 1,
+      "index": true
+    }
+  ],
+  "llms_txt": false,
+  "pages": [
+    {
+      "url": "https://www.renovfermetures.fr/",
+      "url_finale": "https://www.renovfermetures.fr/",
+      "statut": 200,
+      "temps_s": 0.74,
+      "redirections": 0,
+      "profondeur": 0,
+      "x_robots_tag": "",
+      "title": "Menuiserie sur-mesure à Angers depuis 1997",
+      "title_len": 42,
+      "meta_description": "Spécialiste de la rénovation de menuiseries à Angers depuis 1997. Découvrez l'histoire de Rénov Fermetures, ses services et ses engagements.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/",
+      "h1": [
+        "Menuiseries sur-mesure à Angers"
+      ],
+      "h2": [
+        "Une équipe locale qui vous accompagne de A à Z depuis 1997",
+        "Nos menuiseries pour vos projets à Angers",
+        "Un métier exigeant, une équipe qui lui ressemble",
+        "Pour vos projets d'ouvertures : un accompagnement complet en 5 étapes",
+        "Réalisations",
+        "Une équipe fiable pour remplacer vos ouvertures sereinement",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ ]",
+        "Réponses aux questions sur l'entreprise"
+      ],
+      "mots_html_brut": 1585,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": true,
+      "images": 31,
+      "images_sans_alt": 5,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr",
+      "url_finale": "https://www.renovfermetures.fr/",
+      "statut": 200,
+      "temps_s": 0.74,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Menuiserie sur-mesure à Angers depuis 1997",
+      "title_len": 42,
+      "meta_description": "Spécialiste de la rénovation de menuiseries à Angers depuis 1997. Découvrez l'histoire de Rénov Fermetures, ses services et ses engagements.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/",
+      "h1": [
+        "Menuiseries sur-mesure à Angers"
+      ],
+      "h2": [
+        "Une équipe locale qui vous accompagne de A à Z depuis 1997",
+        "Nos menuiseries pour vos projets à Angers",
+        "Un métier exigeant, une équipe qui lui ressemble",
+        "Pour vos projets d'ouvertures : un accompagnement complet en 5 étapes",
+        "Réalisations",
+        "Une équipe fiable pour remplacer vos ouvertures sereinement",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ ]",
+        "Réponses aux questions sur l'entreprise"
+      ],
+      "mots_html_brut": 1585,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": true,
+      "images": 31,
+      "images_sans_alt": 5,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/entreprise/",
+      "url_finale": "https://www.renovfermetures.fr/entreprise/",
+      "statut": 200,
+      "temps_s": 0.56,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Notre entreprise de menuiserie à Angers",
+      "title_len": 39,
+      "meta_description": "Spécialiste de la rénovation de menuiseries à Angers depuis 1997. Découvrez l'histoire de Rénov Fermetures, son équipe et ses engagements.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/entreprise/",
+      "h1": [
+        "Un savoir-faire artisanal transmis depuis 1997"
+      ],
+      "h2": [
+        "Des convictions d'artisan, une équipe qui les porte",
+        "L' histoire de l'entreprise",
+        "[ FAQ - L'entreprise ]",
+        "Questions fréquentes sur notre entreprise"
+      ],
+      "mots_html_brut": 1052,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 8,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/service-apres-vente-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/service-apres-vente-a-angers/",
+      "statut": 200,
+      "temps_s": 0.58,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Service après‑vente menuiseries à Angers",
+      "title_len": 40,
+      "meta_description": "Un problème sur vos menuiseries ? Rénov Fermetures assure le SAV de toutes les installations posées par nos équipes à Angers. Sous garantie ou non. Retour sous 72 h.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/service-apres-vente-a-angers/",
+      "h1": [
+        "Un souci avec votre menuiserie ? Nous sommes là"
+      ],
+      "h2": [
+        "Quel est le problème ?",
+        "[ FAQ - SAV ]",
+        "Nous répondons à vos questions sur notre SAV"
+      ],
+      "mots_html_brut": 798,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/contact/",
+      "url_finale": "https://www.renovfermetures.fr/contact/",
+      "statut": 200,
+      "temps_s": 0.54,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Contact — Rénov Fermetures, menuiserie sur‑mesure à Angers",
+      "title_len": 58,
+      "meta_description": "Contactez Rénov'Fermetures pour votre projet de menuiserie à Angers et alentours. Devis gratuit et sans engagement, retour sous 48 h.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/contact/",
+      "h1": [
+        "Prendre contact est la première étape de votre projet"
+      ],
+      "h2": [
+        "Présentez votre projet"
+      ],
+      "mots_html_brut": 449,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 7,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 1.15,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres sur-mesure à Angers",
+      "title_len": 38,
+      "meta_description": "Fenêtres et baies vitrées sur-mesure en PVC, aluminium, bois et polymère. Fabrication française, pose par nos équipes à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de fenêtres sur-mesure à Angers"
+      ],
+      "h2": [
+        "Nos matériaux pour vos fenêtres et baies-vitrées",
+        "Comment choisir parmi nos gammes de fenêtres sur-mesure ?",
+        "5 étapes pour des fenêtres posées dans les règles de l'art",
+        "Réalisations",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - fenêtres sur-mesure ]",
+        "Nous répondons à vos questions sur nos fenêtres sur-mesure"
+      ],
+      "mots_html_brut": 1619,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 18,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 28 30 11 64",
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 1.58,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres aluminium sur-mesure à Angers",
+      "title_len": 48,
+      "meta_description": "Fenêtres aluminium performantes, design personnalisé et pose par nos menuisiers qualifiés RGE à Angers et ses environs. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en Aluminium à Angers"
+      ],
+      "h2": [
+        "L' Aluminium",
+        "Personnalisation totale pour des fenêtres alu qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres Aluminium ]",
+        "Questions fréquentes sur nos fenêtres alu sur-mesure"
+      ],
+      "mots_html_brut": 1295,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-en-pvc-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-pvc-a-angers/",
+      "statut": 200,
+      "temps_s": 1.47,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres PVC sur-mesure à Angers",
+      "title_len": 42,
+      "meta_description": "Fenêtres PVC nouvelle génération : isolation performante, design soigné et budget maîtrisé. Fabrication française et pose par nos équipes à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-pvc-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en PVC à Angers"
+      ],
+      "h2": [
+        "Fenêtres en PVC",
+        "Personnalisations totale pour des fenêtres PVC qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres PVC ]",
+        "Questions fréquentes sur nos fenêtres PVC sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1091,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-en-polymere-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-polymere-a-angers/",
+      "statut": 200,
+      "temps_s": 1.54,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres polymère sur-mesure à Angers",
+      "title_len": 47,
+      "meta_description": "Fenêtres polymère sur-mesure : la finesse de l'aluminium, la facilité du PVC, un budget accessible. Fabrication française et pose à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-polymere-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en Polymère à Angers"
+      ],
+      "h2": [
+        "Le Polymère",
+        "Personnalisations totale pour des fenêtres polymères qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres en polymère ]",
+        "Les questions sur nos fenêtres en polymère sur-mesure"
+      ],
+      "mots_html_brut": 1187,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.54,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de volets sur‑mesure à Angers",
+      "title_len": 36,
+      "meta_description": "Volets roulants, battants, coulissants et persiennes sur‑mesure. Fabrication française, pose par nos équipes à Angers et environs. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de volets sur-mesure à Angers"
+      ],
+      "h2": [
+        "Quel type de volet pour votre projet ?",
+        "Battant",
+        "Roulant",
+        "Coulissant",
+        "Persiennes",
+        "De l'idée à la pose de vos volets sur-mesure : 5 étapes",
+        "Réalisations",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Volets ]",
+        "Les questions sur nos volets sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1259,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": true,
+      "images": 19,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/volets-roulants-sur-mesure/",
+      "url_finale": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-roulants-sur-mesure/",
+      "statut": 200,
+      "temps_s": 0.8,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de volets roulants sur‑mesure à Angers",
+      "title_len": 45,
+      "meta_description": "Volets roulants sur‑mesure : coffre intégré, rénovation ou tunnel. Motorisation filaire, radio ou solaire. Fabrication française Wizeo, pose à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-roulants-sur-mesure/",
+      "h1": [
+        "Votre poseur de volets roulants sur-mesure à Angers"
+      ],
+      "h2": [
+        "Quel type de pose pour vos volets roulants ?",
+        "Motorisation & domotique",
+        "Notre gamme Wizeo : fabrication française, garantie exceptionnelle",
+        "[ FAQ - Volets roulants]",
+        "Les questions sur nos volets roulants sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1072,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 10,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/volets-battants-coulissants-et-persiennes/",
+      "url_finale": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-battants-coulissants-et-persiennes/",
+      "statut": 200,
+      "temps_s": 1.0,
+      "redirections": 1,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de volets battants, coulissants & persiennes à Angers",
+      "title_len": 60,
+      "meta_description": "Volets battants, coulissants et persiennes sur‑mesure en aluminium, PVC et bois. Fabrication française et pose à Angers par nos équipes. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-battants-coulissants-et-persiennes/",
+      "h1": [
+        "Votre poseur de volets battants, coulissants et persiennes à Angers"
+      ],
+      "h2": [
+        "Battant",
+        "Coulissant",
+        "Persiennes",
+        "Nos derniers chantiers réalisés aux alentours d'Angers",
+        "[ FAQ - Volets battants, Coulissants,  Persiennes ]",
+        "Les questions sur nos volets sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1014,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 7,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/portes-dentree-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/portes-dentree-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.66,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de portes d'entrée sur-mesure à Angers",
+      "title_len": 45,
+      "meta_description": "Portes d'entrée sur-mesure en aluminium, PVC, polymère et bois : design personnalisé, isolation performante et pose soignée à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/portes-dentree-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de portes d'entrée sur-mesure à Angers"
+      ],
+      "h2": [
+        "Portes traditionnelles",
+        "Portes contemporaines",
+        "Nos portes signatures",
+        "De votre idée à votre nouvelle porte d'entrée : 5 étapes",
+        "Réalisations",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Portes d'entrée ]",
+        "Les questions sur nos portes d'entrée sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1316,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 33,
+      "images_sans_alt": 4,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/portes-de-garage-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/portes-de-garage-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.9,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de portes de garage sur-mesure à Angers",
+      "title_len": 46,
+      "meta_description": "Portes de garage sectionnelles, latérales et enroulables sur-mesure. Fabrication française et pose par nos équipes à Angers et environs. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/portes-de-garage-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de portes de garage à Angers"
+      ],
+      "h2": [
+        "Sectionnelle, latérale ou enroulable : laquelle choisir ?",
+        "Sectionnelle",
+        "Sectionnelle Latérale",
+        "Enroulable",
+        "Besoin d'inspiration pour votre garage  ? Voici quelques réalisations",
+        "Pour vos portes de garage : un accompagnement clair en 5 étapes",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Portes de garage ]",
+        "Les questions sur nos portes de garage sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1361,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 16,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/portails-et-clotures-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/portails-et-clotures-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.94,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de portails & clôtures sur-mesure à Angers",
+      "title_len": 49,
+      "meta_description": "Portails et clôtures sur-mesure : conception personnalisée, matériaux durables et pose par nos équipes à Angers et environs. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/portails-et-clotures-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de portails et clôtures sur-mesure à Angers"
+      ],
+      "h2": [
+        "Portails coulissants",
+        "Portails battants",
+        "Motorisation de portails",
+        "Clôtures sur-mesure",
+        "Du premier échange à l'installation de votre portail & clotûre : 5 étapes",
+        "Réalisations",
+        "[ FAQ - Portails & clôtures ]",
+        "Les questions sur nos portails et clôtures sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1246,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 17,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/pergolas-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/pergolas-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.57,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de pergolas sur-mesure à Angers",
+      "title_len": 38,
+      "meta_description": "Pergolas bioclimatiques et pergolas toile sur-mesure à Angers. Conception personnalisée, fabrication française et pose par nos équipes. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/pergolas-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de pergolas sur-mesure à Angers"
+      ],
+      "h2": [
+        "Bioclimatique ou toile : quelle pergola choisir ?",
+        "Pergolas Bioclimatiques",
+        "Pergolas en toile",
+        "Besoin d'inspiration pour vous aider ? Voici quelques un de nos chantiers réalisés à Angers et ses environs",
+        "De l'idée à la pose de votre pergola : 5 étapes",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Pergolas]",
+        "Les questions sur nos pergolas sur-mesure"
+      ],
+      "mots_html_brut": 1596,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": true,
+      "images": 15,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/poseur-de-stores-bannes-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/poseur-de-stores-bannes-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 0.72,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Poseur de stores-bannes sur‑mesure à Angers",
+      "title_len": 43,
+      "meta_description": "Stores-bannes sur‑mesure : plus de 300 coloris de toiles, dimensions de 2 m à 12 m, motorisation et éclairage LED. Fabrication française, pose à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/poseur-de-stores-bannes-sur-mesure-a-angers/",
+      "h1": [
+        "Votre poseur de Stores-bannes sur-mesure à Angers"
+      ],
+      "h2": [
+        "Nos stores-bannes installés",
+        "Vous imaginez votre store-banne, nous le fabriquons et l'installons",
+        "De l'idée à l'installation de votre store-banne : 5 étapes",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Stores-Bannes ]",
+        "Les questions sur nos stores-bannes sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1217,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 15,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/mentions-legales/",
+      "url_finale": "https://www.renovfermetures.fr/mentions-legales/",
+      "statut": 200,
+      "temps_s": 0.48,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Mentions légales - Renov' Fermetures",
+      "title_len": 36,
+      "meta_description": "Le présent site web, accessible à l'adresse www.renovfermetures.fr, est édité par la société OUVERTURE SYSTEM ANGERS, exerçant sous l'enseigne et le nom",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/mentions-legales/",
+      "h1": [],
+      "h2": [
+        "Mentions légales obligatoires - RENOV'FERMETURES",
+        "Coordonnées de contact",
+        "",
+        "Conditions d’accès et d’utilisation",
+        "Propriété intellectuelle",
+        "Données personnelles & cookies",
+        "Responsabilité"
+      ],
+      "mots_html_brut": 854,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "04 44 44 60 40",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/politique-de-confidentialites-et-cookies/",
+      "url_finale": "https://www.renovfermetures.fr/politique-de-confidentialites-et-cookies/",
+      "statut": 200,
+      "temps_s": 0.47,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Politique de confidentialités et cookies - Renov' Fermetures",
+      "title_len": 60,
+      "meta_description": "Le responsable du traitement des données collectées sur ce site est :",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/politique-de-confidentialites-et-cookies/",
+      "h1": [
+        "Politique de gestion des cookies"
+      ],
+      "h2": [
+        "Politique de confidentialité et cookies — Renov'Fermetures",
+        "1. Responsable du traitement",
+        "2. Données collectées",
+        "3. Finalités des traitements",
+        "4. Base légale du traitement",
+        "5. Destinataires des données",
+        "6. Durées de conservation",
+        "7. Sécurité",
+        "8. Vos droits",
+        "9. Transferts hors UE",
+        "10. Modification de la politique",
+        "1. Qu’est-ce qu’un cookie ?",
+        "2. Types de cookies utilisés",
+        "3. Gestion du consentement",
+        "4. Durée de conservation des cookies"
+      ],
+      "mots_html_brut": 1183,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-pvc-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-pvc-a-angers/",
+      "statut": 200,
+      "temps_s": 1.09,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres PVC sur-mesure à Angers",
+      "title_len": 42,
+      "meta_description": "Fenêtres PVC nouvelle génération : isolation performante, design soigné et budget maîtrisé. Fabrication française et pose par nos équipes à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-pvc-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en PVC à Angers"
+      ],
+      "h2": [
+        "Fenêtres en PVC",
+        "Personnalisations totale pour des fenêtres PVC qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres PVC ]",
+        "Questions fréquentes sur nos fenêtres PVC sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1091,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "statut": 200,
+      "temps_s": 1.13,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres aluminium sur-mesure à Angers",
+      "title_len": 48,
+      "meta_description": "Fenêtres aluminium performantes, design personnalisé et pose par nos menuisiers qualifiés RGE à Angers et ses environs. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en Aluminium à Angers"
+      ],
+      "h2": [
+        "L' Aluminium",
+        "Personnalisation totale pour des fenêtres alu qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres Aluminium ]",
+        "Questions fréquentes sur nos fenêtres alu sur-mesure"
+      ],
+      "mots_html_brut": 1295,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-bois-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-bois-a-angers/",
+      "statut": 200,
+      "temps_s": 1.17,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres bois sur-mesure à Angers",
+      "title_len": 43,
+      "meta_description": "Fenêtres bois et bois-aluminium sur-mesure : authenticité, isolation naturelle et fabrication française. Pose par nos équipes à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-bois-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en Bois à Angers"
+      ],
+      "h2": [
+        "Fenêtres en bois",
+        "Personnalisation & spécificités de nos fenêtres bois sur‑mesure",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres en Bois ]",
+        "Les questions sur nos fenêtres bois sur-mesure"
+      ],
+      "mots_html_brut": 1079,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-polymere-a-angers/",
+      "url_finale": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-polymere-a-angers/",
+      "statut": 200,
+      "temps_s": 1.14,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de fenêtres polymère sur-mesure à Angers",
+      "title_len": 47,
+      "meta_description": "Fenêtres polymère sur-mesure : la finesse de l'aluminium, la facilité du PVC, un budget accessible. Fabrication française et pose à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/fenetres-sur-mesure-a-angers/fenetres-sur-mesure-en-polymere-a-angers/",
+      "h1": [
+        "Fenêtres sur-mesure en Polymère à Angers"
+      ],
+      "h2": [
+        "Le Polymère",
+        "Personnalisations totale pour des fenêtres polymères qui vous ressemblent",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ - Fenêtres en polymère ]",
+        "Les questions sur nos fenêtres en polymère sur-mesure"
+      ],
+      "mots_html_brut": 1187,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": true,
+      "images": 13,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/store-banne-clair-2-a-nort-sur-erdre-webp/",
+      "url_finale": "https://www.renovfermetures.fr",
+      "statut": 200,
+      "temps_s": 0.85,
+      "redirections": 1,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Menuiserie sur-mesure à Angers depuis 1997",
+      "title_len": 42,
+      "meta_description": "Spécialiste de la rénovation de menuiseries à Angers depuis 1997. Découvrez l'histoire de Rénov Fermetures, ses services et ses engagements.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/",
+      "h1": [
+        "Menuiseries sur-mesure à Angers"
+      ],
+      "h2": [
+        "Une équipe locale qui vous accompagne de A à Z depuis 1997",
+        "Nos menuiseries pour vos projets à Angers",
+        "Un métier exigeant, une équipe qui lui ressemble",
+        "Pour vos projets d'ouvertures : un accompagnement complet en 5 étapes",
+        "Réalisations",
+        "Une équipe fiable pour remplacer vos ouvertures sereinement",
+        "Notre meilleure publicité, ce sont les mots de ceux qui nous ont fait confiance",
+        "[ FAQ ]",
+        "Réponses aux questions sur l'entreprise"
+      ],
+      "mots_html_brut": 1585,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress"
+      ],
+      "microdata": true,
+      "images": 31,
+      "images_sans_alt": 5,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-roulants-sur-mesure/",
+      "url_finale": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-roulants-sur-mesure/",
+      "statut": 200,
+      "temps_s": 0.51,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de volets roulants sur‑mesure à Angers",
+      "title_len": 45,
+      "meta_description": "Volets roulants sur‑mesure : coffre intégré, rénovation ou tunnel. Motorisation filaire, radio ou solaire. Fabrication française Wizeo, pose à Angers. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-roulants-sur-mesure/",
+      "h1": [
+        "Votre poseur de volets roulants sur-mesure à Angers"
+      ],
+      "h2": [
+        "Quel type de pose pour vos volets roulants ?",
+        "Motorisation & domotique",
+        "Notre gamme Wizeo : fabrication française, garantie exceptionnelle",
+        "[ FAQ - Volets roulants]",
+        "Les questions sur nos volets roulants sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1072,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 10,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    },
+    {
+      "url": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-battants-coulissants-et-persiennes/",
+      "url_finale": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-battants-coulissants-et-persiennes/",
+      "statut": 200,
+      "temps_s": 0.67,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Poseur de volets battants, coulissants & persiennes à Angers",
+      "title_len": 60,
+      "meta_description": "Volets battants, coulissants et persiennes sur‑mesure en aluminium, PVC et bois. Fabrication française et pose à Angers par nos équipes. Devis gratuit.",
+      "meta_robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.renovfermetures.fr/volets-sur-mesure-a-angers/volets-battants-coulissants-et-persiennes/",
+      "h1": [
+        "Votre poseur de volets battants, coulissants et persiennes à Angers"
+      ],
+      "h2": [
+        "Battant",
+        "Coulissant",
+        "Persiennes",
+        "Nos derniers chantiers réalisés aux alentours d'Angers",
+        "[ FAQ - Volets battants, Coulissants,  Persiennes ]",
+        "Les questions sur nos volets sur-mesure à Angers"
+      ],
+      "mots_html_brut": 1014,
+      "jsonld_types": [
+        "Service",
+        "Offer",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization",
+        "ContactPoint",
+        "ImageObject",
+        "PostalAddress",
+        "Place",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer",
+        "Question",
+        "Answer"
+      ],
+      "microdata": false,
+      "images": 7,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 27 30 30",
+        "06 08 42 37 21"
+      ],
+      "lien_tel": true,
+      "faq_detectee": true,
+      "lang": "fr-FR"
+    }
+  ],
+  "synthese": {
+    "pages_crawlees": 26,
+    "pages_html_200": 26,
+    "erreurs_4xx_5xx": [],
+    "pages_redirigees": [
+      "https://www.renovfermetures.fr/fenetre-en-aluminium-sur-mesure-a-angers/",
+      "https://www.renovfermetures.fr/fenetres-sur-mesure-en-pvc-a-angers/",
+      "https://www.renovfermetures.fr/fenetres-sur-mesure-en-polymere-a-angers/",
+      "https://www.renovfermetures.fr/volets-roulants-sur-mesure/",
+      "https://www.renovfermetures.fr/volets-battants-coulissants-et-persiennes/",
+      "https://www.renovfermetures.fr/store-banne-clair-2-a-nort-sur-erdre-webp/"
+    ],
+    "noindex": [],
+    "sans_title": [],
+    "title_trop_long": [],
+    "titles_dupliques": [
+      "Menuiserie sur-mesure à Angers depuis 1997",
+      "Poseur de fenêtres aluminium sur-mesure à Angers",
+      "Poseur de fenêtres PVC sur-mesure à Angers",
+      "Poseur de fenêtres polymère sur-mesure à Angers",
+      "Poseur de volets roulants sur‑mesure à Angers",
+      "Poseur de volets battants, coulissants & persiennes à Angers"
+    ],
+    "sans_meta_description": [],
+    "h1_absent_ou_multiple": [
+      "https://www.renovfermetures.fr/mentions-legales/"
+    ],
+    "contenu_mince_<300_mots": [],
+    "sans_donnees_structurees": [],
+    "types_schema": [
+      [
+        "Question",
+        87
+      ],
+      [
+        "Answer",
+        87
+      ],
+      [
+        "ListItem",
+        57
+      ],
+      [
+        "ImageObject",
+        42
+      ],
+      [
+        "PostalAddress",
+        42
+      ],
+      [
+        "BreadcrumbList",
+        23
+      ],
+      [
+        "Service",
+        21
+      ],
+      [
+        "Offer",
+        21
+      ],
+      [
+        "WebPage",
+        21
+      ],
+      [
+        "WebSite",
+        21
+      ],
+      [
+        "Organization",
+        21
+      ],
+      [
+        "ContactPoint",
+        21
+      ],
+      [
+        "Place",
+        21
+      ],
+      [
+        "FAQPage",
+        17
+      ],
+      [
+        "SearchAction",
+        3
+      ]
+    ],
+    "images_sans_alt": 70,
+    "telephones_trouves": [
+      "02 28 30 11 64",
+      "02 41 27 30 30",
+      "04 44 44 60 40",
+      "06 08 42 37 21"
+    ],
+    "pages_avec_lien_tel": 26,
+    "temps_moyen_s": 0.87,
+    "profondeur_max": 2
+  }
+}

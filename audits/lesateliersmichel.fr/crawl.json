@@ -1,0 +1,1149 @@
+{
+  "site": "https://www.lesateliersmichel.fr/",
+  "date": "2026-12-01",
+  "http_vers_https": false,
+  "robots_txt_present": true,
+  "bots": {
+    "GPTBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "OAI-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ChatGPT-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "PerplexityBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Perplexity-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "ClaudeBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-SearchBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Claude-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Google-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Applebot-Extended": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "CCBot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bytespider": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "meta-externalagent": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "MistralAI-User": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Bingbot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    },
+    "Googlebot": {
+      "regle_appliquee": "*",
+      "bloque_tout": false
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://www.lesateliersmichel.fr/sitemap.xml",
+      "nb_loc": 5,
+      "index": true
+    }
+  ],
+  "llms_txt": false,
+  "pages": [
+    {
+      "url": "https://www.lesateliersmichel.fr/",
+      "url_finale": "https://www.lesateliersmichel.fr/",
+      "statut": 200,
+      "temps_s": 0.93,
+      "redirections": 0,
+      "profondeur": 0,
+      "x_robots_tag": "",
+      "title": "Artisan menuisier à Angers et au Lion d'Angers (49) - Les Ateliers Michel - ATELIERS MICHEL",
+      "title_len": 91,
+      "meta_description": "Entreprise de menuiserie à Angers (pose de fenêtres, portes, stores, terrasses), Les Ateliers Michel vous accompagnent. Contactez-nous.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/",
+      "h1": [
+        "Les Ateliers Michel, artisan menuisier à Angers et Le Lion-d'Angers"
+      ],
+      "h2": [
+        "Nos gammes de produits",
+        "Qui sommes-nous ?",
+        "Les Ateliers Michel",
+        "Vous avez un projet ?",
+        "Nos réalisations",
+        "Nos valeurs, clés de réussite",
+        "Nos clients témoignent",
+        "Nous sommes à votre écoute"
+      ],
+      "mots_html_brut": 909,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "SearchAction",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 29,
+      "images_sans_alt": 25,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr",
+      "url_finale": "https://www.lesateliersmichel.fr/",
+      "statut": 200,
+      "temps_s": 0.86,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Artisan menuisier à Angers et au Lion d'Angers (49) - Les Ateliers Michel - ATELIERS MICHEL",
+      "title_len": 91,
+      "meta_description": "Entreprise de menuiserie à Angers (pose de fenêtres, portes, stores, terrasses), Les Ateliers Michel vous accompagnent. Contactez-nous.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/",
+      "h1": [
+        "Les Ateliers Michel, artisan menuisier à Angers et Le Lion-d'Angers"
+      ],
+      "h2": [
+        "Nos gammes de produits",
+        "Qui sommes-nous ?",
+        "Les Ateliers Michel",
+        "Vous avez un projet ?",
+        "Nos réalisations",
+        "Nos valeurs, clés de réussite",
+        "Nos clients témoignent",
+        "Nous sommes à votre écoute"
+      ],
+      "mots_html_brut": 909,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "SearchAction",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 29,
+      "images_sans_alt": 25,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/qui-sommes-nous/",
+      "url_finale": "https://www.lesateliersmichel.fr/qui-sommes-nous/",
+      "statut": 200,
+      "temps_s": 0.77,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Qui sommes-nous ? - ATELIERS MICHEL",
+      "title_len": 35,
+      "meta_description": "",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/qui-sommes-nous/",
+      "h1": [
+        "Qui sommes-nous ?"
+      ],
+      "h2": [
+        "Nos valeurs, clés de réussite",
+        "Notre histoire",
+        "Notre engagement environnemental : une menuiserie durable et responsable dans le 49",
+        "Des garanties solides pour vos projets de menuiserie",
+        "L'équipe",
+        "Vous avez un projet ?",
+        "Nos clients témoignent"
+      ],
+      "mots_html_brut": 903,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 15,
+      "images_sans_alt": 5,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/nos-realisations/",
+      "url_finale": "https://www.lesateliersmichel.fr/nos-realisations/",
+      "statut": 200,
+      "temps_s": 0.74,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Nos réalisations - ATELIERS MICHEL",
+      "title_len": 34,
+      "meta_description": "Découvrez au fil de cette page l'ensemble de nos réalisations en menuiserie. Portes, fenêtres, volets, portails, stores ou aménagements sur mesure : chaque",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/nos-realisations/",
+      "h1": [
+        "Nos réalisations"
+      ],
+      "h2": [],
+      "mots_html_brut": 326,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 9,
+      "images_sans_alt": 1,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/garanties/",
+      "url_finale": "https://www.lesateliersmichel.fr/garanties/",
+      "statut": 200,
+      "temps_s": 0.81,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Garanties - ATELIERS MICHEL",
+      "title_len": 27,
+      "meta_description": "Choisir Solabaie, c'est l'assurance d'allier la force d'un grand réseau national à la proximité et au savoir-faire de notre entreprise locale.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/garanties/",
+      "h1": [
+        "Garanties"
+      ],
+      "h2": [
+        "Nos Garanties et Engagements.",
+        "Pourquoi faire confiance aux Ateliers Michel ?",
+        "Certifications de notre entreprise de menuiserie.",
+        "Garantie décennale :",
+        "Nos partenaires industriels français : Le choix du Made in France et de la qualité",
+        "Des questions ? Un besoin ?"
+      ],
+      "mots_html_brut": 553,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 7,
+      "images_sans_alt": 4,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/contact/",
+      "url_finale": "https://www.lesateliersmichel.fr/contact/",
+      "statut": 200,
+      "temps_s": 0.78,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Contact - ATELIERS MICHEL",
+      "title_len": 25,
+      "meta_description": "02 41 18 08 63",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/contact/",
+      "h1": [],
+      "h2": [
+        "Une question ?",
+        "Nous sommes à votre écoute"
+      ],
+      "mots_html_brut": 184,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 3,
+      "images_sans_alt": 0,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/porte/",
+      "url_finale": "https://www.lesateliersmichel.fr/porte/",
+      "statut": 200,
+      "temps_s": 0.76,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de portes d'entrée et de garage à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 89,
+      "meta_description": "Pose de portes d'entrée (bois, alu, PVC, mixte, vitrée) et portes de garage sur mesure à Angers et dans le Maine-et-Loire. Devis gratuit.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/porte/",
+      "h1": [
+        "Pose de portes d’entrée et de garage à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Portes d’entrée : sécurité, isolation et personnalité",
+        "Portes de garage : confort, sécurité et sur mesure"
+      ],
+      "mots_html_brut": 833,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 13,
+      "images_sans_alt": 4,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/fenetre/",
+      "url_finale": "https://www.lesateliersmichel.fr/fenetre/",
+      "statut": 200,
+      "temps_s": 0.82,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de fenêtres sur mesure à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 80,
+      "meta_description": "Pose de fenêtres sur mesure à Angers : PVC, aluminium, bois, hybride. Isolation, esthétique, qualité. Devis gratuit avec Les Ateliers Michel (49).",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/fenetre/",
+      "h1": [
+        "Pose de fenêtres sur mesure à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Quel type de fenêtre choisir pour votre projet ?",
+        "Performance thermique et acoustique : Le confort absolu pour votre habitat"
+      ],
+      "mots_html_brut": 547,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 14,
+      "images_sans_alt": 6,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/portail-et-cloture/",
+      "url_finale": "https://www.lesateliersmichel.fr/portail-et-cloture/",
+      "statut": 200,
+      "temps_s": 0.76,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Portails et clôtures sur mesure à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 84,
+      "meta_description": "Portails alu ou PVC sur mesure, clôtures et panneaux. Pose soignée par Les Ateliers Michel à Angers et dans le Maine-et-Loire. Devis gratuit.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/portail-et-cloture/",
+      "h1": [
+        "Portails et clôtures sur mesure à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Portails aluminium : robustesse et personnalisation"
+      ],
+      "mots_html_brut": 650,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 10,
+      "images_sans_alt": 4,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/terrasse/",
+      "url_finale": "https://www.lesateliersmichel.fr/terrasse/",
+      "statut": 200,
+      "temps_s": 0.96,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Pose de terrasse en bois et aménagement extérieur à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 102,
+      "meta_description": "Pose de terrasse bois, stores et garde-corps à Angers et dans le Maine-et-Loire. Artisan menuisier, conseil et sur-mesure. Devis gratuit.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/terrasse/",
+      "h1": [
+        "Pose de terrasse en bois et aménagement extérieur à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Terrasse en bois : chaleur, élégance et durabilité",
+        "Stores extérieurs : protéger et habiller votre terrasse",
+        "Pergolas et carports sur-mesure : confort, protection et style pour votre extérieur"
+      ],
+      "mots_html_brut": 1154,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 19,
+      "images_sans_alt": 12,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/interieurs/",
+      "url_finale": "https://www.lesateliersmichel.fr/interieurs/",
+      "statut": 200,
+      "temps_s": 0.98,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Aménagement intérieur sur mesure à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 85,
+      "meta_description": "Aménagement intérieur sur mesure à Angers : sols, escaliers, dressings, verrières, stores. Pose soignée par Les Ateliers Michel dans le Maine-et-Loire.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/interieurs/",
+      "h1": [
+        "Aménagement intérieur sur mesure à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Pose de sols : parquet, stratifié et vinyle",
+        "Installation d’escaliers en bois ou métal",
+        "Dressings et placards sur mesure",
+        "Pose de stores intérieurs : élégance et confort",
+        "Pose de verrières intérieures style atelier"
+      ],
+      "mots_html_brut": 1298,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 27,
+      "images_sans_alt": 8,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/professionnels/",
+      "url_finale": "https://www.lesateliersmichel.fr/professionnels/",
+      "statut": 200,
+      "temps_s": 0.88,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Aménagement et menuiserie pour professionnels à Angers et dans le Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 98,
+      "meta_description": "Aménagement de bureaux et magasins à Angers : conception sur-mesure et pose par Les Ateliers Michel. Devis gratuit dans le Maine-et-Loire.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/professionnels/",
+      "h1": [
+        "Aménagement et menuiserie pour professionnels à Angers et dans le Maine-et-Loire"
+      ],
+      "h2": [
+        "Aménagement de bureaux et magasins : des espaces professionnels sur-mesure"
+      ],
+      "mots_html_brut": 514,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "ImageObject",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 8,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/dressing-sur-mesure-encadrant-une-porte/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/dressing-sur-mesure-encadrant-une-porte/",
+      "statut": 200,
+      "temps_s": 0.8,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Dressing sur-mesure encadrant une porte - ATELIERS MICHEL",
+      "title_len": 57,
+      "meta_description": "Pose d'une porte d'entrée aluminium blanche avec imposte vitrée en Maine-et-Loire. Installation soignée par Les Ateliers Michel, menuiserie locale.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/dressing-sur-mesure-encadrant-une-porte/",
+      "h1": [],
+      "h2": [
+        "Réalisation d’un dressing sur-mesure encadrant une porte d’accès à la chambre",
+        "Optimiser l’espace tout en apportant une vraie touche esthétique est un enjeu majeur dans l’aménagement d’une chambre à coucher. Dans cette réalisation, nous avons exploité le mur d’entrée de la pièce pour installer un ensemble de rangements totalement intégré, qui encadre avec élégance la porte d’accès."
+      ],
+      "mots_html_brut": 315,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 3,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-contemporaine-en-maine-et-loire-3/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-contemporaine-en-maine-et-loire-3/",
+      "statut": 200,
+      "temps_s": 0.8,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée aluminium contemporaine en Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 74,
+      "meta_description": "Pose d'une porte d'entrée aluminium gris anthracite avec vitrages décoratifs en Maine-et-Loire. Design contemporain et finition soignée.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-contemporaine-en-maine-et-loire-3/",
+      "h1": [
+        "Pose d’une porte d’entrée aluminium avec vitrages décoratifs"
+      ],
+      "h2": [
+        "Nous avons installé cette porte d’entrée en aluminium pour un particulier en Maine-et-Loire. Son design contemporain, avec ses lignes horizontales et ses inserts vitrés, apporte une touche moderne à la façade tout en laissant passer la lumière naturelle."
+      ],
+      "mots_html_brut": 244,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-cintree-gris-anthracite/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-cintree-gris-anthracite/",
+      "statut": 200,
+      "temps_s": 0.76,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée aluminium cintrée gris anthracite - ATELIERS MICHEL",
+      "title_len": 66,
+      "meta_description": "Pose d'une porte d'entrée aluminium gris anthracite avec ouverture cintrée et inserts vitrés, réalisée par Les Ateliers Michel en Maine-et-Loire.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-cintree-gris-anthracite/",
+      "h1": [
+        "Porte d’entrée aluminium avec ouverture cintrée et inserts vitrés"
+      ],
+      "h2": [
+        "Cette porte d’entrée en aluminium s’intègre dans une ouverture cintrée, avec un design contemporain marqué par des inserts vitrés en diagonale. La teinte gris anthracite et les lignes épurées apportent une touche moderne à la façade."
+      ],
+      "mots_html_brut": 255,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/porte-dentree-vitree-kline-avec-motifs-en-maine-et-loire/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/porte-dentree-vitree-kline-avec-motifs-en-maine-et-loire/",
+      "statut": 200,
+      "temps_s": 0.74,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée vitrée Kline avec motifs en Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 75,
+      "meta_description": "Pose d'une porte d'entrée vitrée Kline à motifs géométriques en Maine-et-Loire. Design contemporain, luminosité et finition soignée par Les Ateliers Michel.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/porte-dentree-vitree-kline-avec-motifs-en-maine-et-loire/",
+      "h1": [
+        "Installation d’une porte d’entrée vitrée Kline avec décor géométrique"
+      ],
+      "h2": [
+        "Cette porte d’entrée allie design contemporain et luminosité grâce à son large vitrage central orné de motifs géométriques. Le cadre anthracite s’intègre parfaitement dans l’encadrement en pierre claire de cette maison rénovée."
+      ],
+      "mots_html_brut": 243,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/mentions-legales/",
+      "url_finale": "https://www.lesateliersmichel.fr/mentions-legales/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 1,
+      "x_robots_tag": "",
+      "title": "Mentions légales - ATELIERS MICHEL",
+      "title_len": 34,
+      "meta_description": "",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/mentions-legales/",
+      "h1": [
+        "Mentions légales"
+      ],
+      "h2": [
+        "Définitions",
+        "1. Présentation du site internet.",
+        "2. Conditions générales d’utilisation du site et des services proposés.",
+        "3. Description des services fournis.",
+        "4. Limitations contractuelles sur les données techniques.",
+        "5. Propriété intellectuelle et contrefaçons.",
+        "6. Limitations de responsabilité.",
+        "7. Gestion des données personnelles."
+      ],
+      "mots_html_brut": 3233,
+      "jsonld_types": [
+        "Article",
+        "Person",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 3,
+      "images_sans_alt": 0,
+      "telephones": [
+        "02 41 18 08 63",
+        "0241487578"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/porte-dentree-bois-bleue-avec-imposte-vitree-en-touraine/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/porte-dentree-bois-bleue-avec-imposte-vitree-en-touraine/",
+      "statut": 200,
+      "temps_s": 0.73,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée bois bleue avec imposte vitrée en Touraine - ATELIERS MICHEL",
+      "title_len": 75,
+      "meta_description": "Pose d'une porte d'entrée en bois bleu avec imposte vitrée et lanterne en Touraine par Les Ateliers Michel, menuiserie en Maine-et-Loire.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/porte-dentree-bois-bleue-avec-imposte-vitree-en-touraine/",
+      "h1": [
+        "Pose d’une porte d’entrée en bois bleu avec imposte et lanterne en Touraine"
+      ],
+      "h2": [
+        "Cette porte d’entrée en bois se distingue par sa teinte bleue vive et son caractère traditionnel. Équipée d’une imposte vitrée à petits carreaux et surmontée d’une lanterne murale, elle apporte du cachet à cette façade en pierre."
+      ],
+      "mots_html_brut": 257,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-avec-imposte-vitree/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-avec-imposte-vitree/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Porte d'entrée aluminium avec imposte vitrée - ATELIERS MICHEL",
+      "title_len": 62,
+      "meta_description": "Pose d'une porte d'entrée aluminium blanche avec imposte vitrée en Maine-et-Loire. Installation soignée par Les Ateliers Michel, menuiserie locale.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-avec-imposte-vitree/",
+      "h1": [
+        "Installation d’une porte d’entrée aluminium avec imposte latérale vitrée"
+      ],
+      "h2": [
+        "Cette porte d’entrée en aluminium associe le vantail principal et une imposte latérale vitrée pour apporter de la lumière dans l’entrée. Le cadre blanc s’intègre harmonieusement à la façade en pierre et au plafond bois de ce porche d’accueil."
+      ],
+      "mots_html_brut": 255,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/categorie/autres/",
+      "url_finale": "https://www.lesateliersmichel.fr/categorie/autres/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Autres - ATELIERS MICHEL",
+      "title_len": 24,
+      "meta_description": "",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/categorie/autres/",
+      "h1": [
+        "Autres"
+      ],
+      "h2": [],
+      "mots_html_brut": 248,
+      "jsonld_types": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 9,
+      "images_sans_alt": 0,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/categorie/portes/",
+      "url_finale": "https://www.lesateliersmichel.fr/categorie/portes/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 2,
+      "x_robots_tag": "",
+      "title": "Portes - ATELIERS MICHEL",
+      "title_len": 24,
+      "meta_description": "",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/categorie/portes/",
+      "h1": [
+        "Portes"
+      ],
+      "h2": [],
+      "mots_html_brut": 252,
+      "jsonld_types": [
+        "CollectionPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem",
+        "WebSite",
+        "Organization"
+      ],
+      "microdata": false,
+      "images": 9,
+      "images_sans_alt": 0,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://lesateliersmichel.fr/",
+      "erreur": "HTTPSConnectionPool(host='lesateliersmichel.fr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-en-maine-et-loire/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-en-maine-et-loire/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 3,
+      "x_robots_tag": "",
+      "title": "Pose de garde-corps aluminium en Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 65,
+      "meta_description": "Pose d'un garde-corps aluminium pour terrasse en Maine-et-Loire. Panneaux perforés, finition sombre, installation soignée par Les Ateliers Michel.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-en-maine-et-loire/",
+      "h1": [
+        "Installation d’un garde-corps en aluminium pour sécuriser une terrasse"
+      ],
+      "h2": [
+        "Ce garde-corps en aluminium sombre a été installé sur une terrasse pour allier sécurité et discrétion. Les panneaux perforés offrent une protection efficace tout en laissant passer la lumière et préservant la vue sur l’environnement."
+      ],
+      "mots_html_brut": 229,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-sur-terrasse-en-maine-et-loire/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-sur-terrasse-en-maine-et-loire/",
+      "statut": 200,
+      "temps_s": 0.75,
+      "redirections": 0,
+      "profondeur": 3,
+      "x_robots_tag": "",
+      "title": "Pose de garde-corps aluminium sur terrasse en Maine-et-Loire - ATELIERS MICHEL",
+      "title_len": 78,
+      "meta_description": "Pose d'un garde-corps aluminium anthracite avec panneaux ajourés sur terrasse par Les Ateliers Michel, menuiserie en Maine-et-Loire.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-sur-terrasse-en-maine-et-loire/",
+      "h1": [
+        "Installation d’un garde-corps aluminium anthracite avec panneaux ajourés sur terrasse"
+      ],
+      "h2": [
+        "Ce chantier montre la pose d’un garde-corps en aluminium gris anthracite sur une terrasse en milieu urbain. Les panneaux ajourés offrent intimité et sécurité tout en laissant passer la lumière. Un ouvrage solide et discret, adapté aux espaces extérieurs."
+      ],
+      "mots_html_brut": 252,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    },
+    {
+      "url": "https://www.lesateliersmichel.fr/realisation/pose-de-parquet-stratifie-dans-une-maison-neuve/",
+      "url_finale": "https://www.lesateliersmichel.fr/realisation/pose-de-parquet-stratifie-dans-une-maison-neuve/",
+      "statut": 200,
+      "temps_s": 0.73,
+      "redirections": 0,
+      "profondeur": 3,
+      "x_robots_tag": "",
+      "title": "Pose de parquet stratifié dans une maison neuve - ATELIERS MICHEL",
+      "title_len": 65,
+      "meta_description": "Pose de parquet stratifié dans une maison neuve en Maine-et-Loire. Un revêtement chaleureux posé avec soin par Les Ateliers Michel.",
+      "meta_robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "canonical": "https://www.lesateliersmichel.fr/realisation/pose-de-parquet-stratifie-dans-une-maison-neuve/",
+      "h1": [
+        "Pose de parquet stratifié dans un grand espace ouvert à vivre"
+      ],
+      "h2": [
+        "Nous avons réalisé la pose d’un parquet stratifié dans cette maison en cours de finition. Un revêtement de sol chaleureux qui transforme l’espace et apporte confort et esthétique à l’ensemble des pièces."
+      ],
+      "mots_html_brut": 251,
+      "jsonld_types": [
+        "BreadcrumbList",
+        "ListItem",
+        "ListItem"
+      ],
+      "microdata": false,
+      "images": 6,
+      "images_sans_alt": 2,
+      "telephones": [
+        "02 41 18 08 63"
+      ],
+      "lien_tel": true,
+      "faq_detectee": false,
+      "lang": "en-US"
+    }
+  ],
+  "synthese": {
+    "pages_crawlees": 25,
+    "pages_html_200": 24,
+    "erreurs_4xx_5xx": [],
+    "pages_redirigees": [],
+    "noindex": [],
+    "sans_title": [],
+    "title_trop_long": [
+      "https://www.lesateliersmichel.fr/",
+      "https://www.lesateliersmichel.fr",
+      "https://www.lesateliersmichel.fr/porte/",
+      "https://www.lesateliersmichel.fr/fenetre/",
+      "https://www.lesateliersmichel.fr/portail-et-cloture/",
+      "https://www.lesateliersmichel.fr/terrasse/",
+      "https://www.lesateliersmichel.fr/interieurs/",
+      "https://www.lesateliersmichel.fr/professionnels/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-contemporaine-en-maine-et-loire-3/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-cintree-gris-anthracite/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-vitree-kline-avec-motifs-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-bois-bleue-avec-imposte-vitree-en-touraine/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-avec-imposte-vitree/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-sur-terrasse-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-parquet-stratifie-dans-une-maison-neuve/"
+    ],
+    "titles_dupliques": [
+      "Artisan menuisier à Angers et au Lion d'Angers (49) - Les Ateliers Michel - ATELIERS MICHEL"
+    ],
+    "sans_meta_description": [
+      "https://www.lesateliersmichel.fr/qui-sommes-nous/",
+      "https://www.lesateliersmichel.fr/mentions-legales/",
+      "https://www.lesateliersmichel.fr/categorie/autres/",
+      "https://www.lesateliersmichel.fr/categorie/portes/"
+    ],
+    "h1_absent_ou_multiple": [
+      "https://www.lesateliersmichel.fr/contact/",
+      "https://www.lesateliersmichel.fr/realisation/dressing-sur-mesure-encadrant-une-porte/"
+    ],
+    "contenu_mince_<300_mots": [
+      "https://www.lesateliersmichel.fr/contact/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-contemporaine-en-maine-et-loire-3/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-cintree-gris-anthracite/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-vitree-kline-avec-motifs-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-bois-bleue-avec-imposte-vitree-en-touraine/",
+      "https://www.lesateliersmichel.fr/realisation/porte-dentree-aluminium-avec-imposte-vitree/",
+      "https://www.lesateliersmichel.fr/categorie/autres/",
+      "https://www.lesateliersmichel.fr/categorie/portes/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-garde-corps-aluminium-sur-terrasse-en-maine-et-loire/",
+      "https://www.lesateliersmichel.fr/realisation/pose-de-parquet-stratifie-dans-une-maison-neuve/"
+    ],
+    "sans_donnees_structurees": [],
+    "types_schema": [
+      [
+        "ListItem",
+        44
+      ],
+      [
+        "BreadcrumbList",
+        22
+      ],
+      [
+        "ImageObject",
+        20
+      ],
+      [
+        "WebSite",
+        15
+      ],
+      [
+        "Organization",
+        15
+      ],
+      [
+        "Article",
+        13
+      ],
+      [
+        "Person",
+        13
+      ],
+      [
+        "WebPage",
+        13
+      ],
+      [
+        "SearchAction",
+        2
+      ],
+      [
+        "CollectionPage",
+        2
+      ]
+    ],
+    "images_sans_alt": 115,
+    "telephones_trouves": [
+      "02 41 18 08 63",
+      "0241487578"
+    ],
+    "pages_avec_lien_tel": 24,
+    "temps_moyen_s": 0.8,
+    "profondeur_max": 3
+  }
+}
