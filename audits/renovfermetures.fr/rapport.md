@@ -1,166 +1,167 @@
-# Audit SEO · GEO · SEA · Local — Rénov'Fermetures
-*https://www.renovfermetures.fr · Menuiserie extérieure (fenêtres, volets, portes, portails, pergolas, stores) · Angers + 40 km · Audit du 1er décembre 2026*
-*Objectif fixé : **plus d'appels et de demandes de devis via le site.***
-
-> Périmètre des données : crawl complet du site (21 pages), registre des entreprises (API recherche-entreprises), annuaire RGE officiel ADEME, recherches Google/annuaires, crawl de 2 concurrents.
-> **Non accessibles** : Search Console, GA4/GTM (contenu du conteneur), fiche Google Business Profile en direct, PageSpeed (domaine bloqué). Les points qui en dépendent sont marqués « à vérifier ».
+# Rénov'Fermetures — Plan d'action « plus d'appels et de devis » (v2)
+*https://www.renovfermetures.fr · Menuiserie extérieure · Angers + 40 km · 1er décembre 2026*
+*v2 = v1 relue de façon critique : faits corrigés, score supprimé, priorités réordonnées, modèle de retour chiffré, limites explicites. La v1 reste dans l'historique git.*
 
 ---
 
-## 1. Synthèse dirigeant
+## 0. Ce qu'il faut savoir avant de lire
 
-**Score estimé : 49/100 — fragile** (Technique 15/20 · Contenu 13/20 · GEO 5/15 · Local 9/25 · Autorité 3/10 · Conversion 4/10)
+**Ce qui est vérifié** (crawl du site, registre des entreprises, annuaire RGE ADEME, BODACC via annuaires légaux, recherches web) :
+- Le site (19 pages uniques, WordPress + Elementor) est propre et bien rédigé. Son problème est la **conversion** et la **confiance**, pas la technique.
+- Le site est édité par **OUVERTURE SYSTEM ANGERS** (SIREN 101 481 430, créée le 23/02/2025, gérant S. Bretaud).
+- L'ancienne société **RENOV'FERMETURES** (SIREN 413 501 255, créée en 1997, à la même adresse) est en **liquidation judiciaire** : jugement d'ouverture du 17/12/2025, publié au BODACC le 23/12/2025, liquidatrice SELARL Mélanie Krebs. **Aucun avis de cession trouvé.** Le lien juridique entre les deux sociétés n'est pas établi.
+- **Aucune des deux sociétés ne figure dans l'annuaire RGE de l'ADEME** au 01/12/2026, alors que le site affiche « Certifié RGE ».
 
-Le site est **propre techniquement et bien rédigé** (pages services de 1 000–1 600 mots, schema riche, HTML rapide). Le problème n'est pas le site en lui-même : c'est **la confiance et le chemin vers l'appel/le devis**.
+**Ce qui n'a PAS pu être vérifié** et qui peut changer les priorités : trafic réel (GA4, Search Console), volume d'appels et d'appels manqués, fiche Google Business Profile en direct, propriétaires des numéros 02 41 27 30 30 et 02 28 30 11 64, capacité de l'équipe, panier moyen, taux de signature.
 
-**Les 3 freins principaux**
-1. 🔴 **Risque de confiance lié à la reprise.** L'ancienne société RENOV'FERMETURES (SIREN 413 501 255, créée en 1997) fait l'objet d'une procédure collective (liquidation judiciaire du 23/12/2025 relayée par les annuaires). L'activité est exploitée depuis 2025 par **OUVERTURE SYSTEM ANGERS** (SIREN 101 481 430). Résultat : certains annuaires indiquent l'établissement « probablement fermé définitivement », et **les moteurs IA associent déjà la marque à une liquidation** (constaté lors de nos recherches). Un prospect qui vérifie avant d'appeler… n'appelle pas.
-2. 🔴 **Mention « Certifié RGE » non vérifiable.** Ni OUVERTURE SYSTEM ANGERS ni l'ancienne société n'apparaissent dans l'annuaire RGE officiel de l'ADEME (vérifié le 01/12/2026 par SIREN). Or le site affiche « Certifié RGE + Garantie » sur toutes les pages, et le schema indique « certifiée Qualibat et RGE ». **Risque juridique** (pratique commerciale trompeuse, art. L121-2 du Code de la consommation) **et commercial** (un client qui vise MaPrimeRénov'/CEE découvrira l'écart).
-3. 🔴 **Le chemin vers la conversion fuit.** Le numéro fixe en en-tête (02 41 27 30 30) **n'est pas cliquable** (il renvoie vers /contact/), « Contactez-nous au 06 08… » renvoie aussi vers /contact/ au lieu de lancer l'appel, **un 3e numéro (02 28 30 11 64) apparaît sur la page Fenêtres** — la page la plus stratégique —, et **aucune page service ne contient de formulaire** : tout passe par /contact/ (7 champs).
-
-**Les 3 leviers à plus fort potentiel**
-1. **Avis Google** : 4,3/5 sur ~9 avis (donnée annuaire, à confirmer sur la fiche) contre 4,9/132 (ACB Portes et Fenêtres), 5/74 (Epure Ouverture), 4,8/51 (Lorenove), 4,6/336 (Komilfo, PagesJaunes). C'est le premier facteur de choix et de classement dans Maps.
-2. **Conversion sur chaque page service** : formulaire court intégré + barre d'appel mobile + numéro unique cliquable.
-3. **Réalisations = preuves locales** : les 9 chantiers montrés en vignettes sur l'accueil deviennent des pages (commune, produit, avant/après, délai, fourchette de budget, avis du client). Les concurrents ont 167 (ACB) et 201 (Ateliers Michel) URLs contre 20 ici.
-
-**Gain attendu** : sans accès à GA4/GSC, impossible de chiffrer la base actuelle. Hypothèse de travail à valider : les correctifs de conversion (semaines 1–2) augmentent le taux de contact du trafic existant ; les avis et les réalisations augmentent le trafic Maps/organique à 3–6 mois. Le suivi mis en place en semaine 1 donnera la base de référence.
+➜ **Le plan commence donc par 30 minutes d'échange avec le gérant (§1).** Sans ces réponses, toute estimation reste une hypothèse.
 
 ---
 
-## 2. Le marché local (Angers, menuiserie extérieure)
+## 1. Étape 0 — Questions au gérant (30 min, avant toute action)
 
-| Acteur | Note Google / avis* | Site (URLs) | Points forts constatés |
-|---|---|---|---|
-| **Rénov'Fermetures** | 4,3 / ~9 | 20 | Showroom, 1997, gamme large, pages services longues |
-| ACB Portes et Fenêtres (St-Barthélemy) | 4,9 / 124–132 | ~167 | Formulaire sur les pages services, schema HomeAndConstructionBusiness, page Somfy |
-| Epure Ouverture | 5 / 74 (affiché) | n.c. | Avis mis en avant, pages par produit |
-| Lorenove Angers | 4,8 / 51 | réseau national | Marque nationale + agence locale |
-| Fenêtrier de l'Anjou | 4,6 / 54 | n.c. | Réseau Decostory |
-| Komilfo (Beaucouzé) | 4,6 / 336 (PagesJaunes) | réseau | Volume d'avis massif, pergolas/stores |
-| Les Ateliers Michel (Solabaie) | 4,9 / 10 | ~201 | Blog/articles, schema Article/Person |
-| Fenêtres d'Anjou (Janneau) | n.c. | réseau | Fabricant local, garantie 20 ans |
-| Fenêtres sur Loir | n.c. | n.c. | RGE Qualibat depuis 2003, aides MaPrimeRénov' expliquées |
-
-*Notes relevées sur annuaires/sites le 01/12/2026, à confirmer sur Google Maps.
-
-**Conclusions**
-1. Le marché est **saturé d'acteurs bien notés** : avec 9 avis, Rénov'Fermetures est invisible dans la comparaison que font les prospects (et les IA, qui reprennent ces notes).
-2. **Personne n'affiche de prix** sur les pages fenêtres analysées (0 montant en € chez les 4 sites testés) → espace vide à occuper.
-3. Les concurrents qui gagnent produisent **du volume de preuves** (pages, avis, réalisations), pas forcément de meilleurs textes.
-
----
-
-## 3. Diagnostic détaillé
-
-### 3.1 Technique (15/20)
-- 🟢 WordPress 7.1 + Elementor 4.4 (thème Hello), hébergement o2switch, temps de réponse moyen 0,87 s, robots.txt correct (aucun bot IA bloqué), sitemap présent, 0 erreur 4xx/5xx, 1 seul H1 par page (sauf mentions légales).
-- 🟠 **Liens internes vers des URLs redirigées** : le menu pointe vers `/fenetres-sur-mesure-en-pvc-a-angers/`, `/volets-roulants-sur-mesure/`… qui redirigent (301) vers les URLs hiérarchiques. → Mettre les URLs finales dans le menu et les liens.
-- 🟠 `/maintenance-temporaire/` est dans le sitemap → la retirer (noindex ou suppression).
-- 🟠 Page de pièce jointe indexable `/store-banne-clair-2-a-nort-sur-erdre-webp/` → désactiver les pages de médias (Yoast/Rank Math : « rediriger les attachements »).
-- 🟠 70 images sans attribut `alt` (sur 26 pages crawlées).
-- 🟠 HTML de 253 Ko sur l'accueil (Elementor) → vérifier les Core Web Vitals mobiles (INP/LCP) dans PageSpeed Insights / Search Console.
-- ⚪ Redirection http→https : non vérifiable depuis notre environnement, à contrôler.
-
-### 3.2 Contenu (13/20)
-- 🟢 Une page par famille de produits + sous-pages matériaux (PVC, alu, bois, polymère), FAQ, zone citée (Avrillé, Trélazé, Bouchemaine, Beaucouzé, St-Barthélemy).
-- 🔴 **Aucun prix, aucune fourchette** — c'est la première question des prospects et le contenu le plus cité par les IA.
-- 🔴 **Réalisations non exploitées** : 9 vignettes (Avrillé, Rochefort-sur-Loire, Angers…) sans page dédiée.
-- 🟠 Aucune page « aides / financement / TVA » (à rédiger seulement après clarification du RGE).
-- 🟠 Pas de contenu « réparation/dépannage » hors page SAV, alors que des concurrents captent « réparation volet roulant Angers ».
-- 🟠 Allégations à étayer : « Fabrication 100 % française » (citer les fabricants, ex. Armen mentionné dans un avis), « Garantie » (laquelle, combien d'années, quel assureur décennal ?).
-
-### 3.3 GEO — visibilité dans les IA (5/15)
-- 🔴 Les IA trouvent d'abord **la liquidation de l'ancienne entité** et des fiches « fermé » → elles ne recommandent pas l'entreprise, voire la déconseillent.
-- 🔴 La marque n'apparaît pas dans les réponses de type « quelle entreprise choisir pour changer ses fenêtres à Angers » (ACB, Epure, Lorenove, Fenêtrier de l'Anjou, Windo, Ateliers Michel ressortent).
-- 🟢 Schema Organization + Service + FAQPage + PostalAddress présent, contenu lisible sans JavaScript.
-- 🟠 Type schema générique (`Organization`) au lieu de `HomeAndConstructionBusiness`, sans horaires, sans géolocalisation, sans `sameAs`.
-
-### 3.4 SEO local (9/25)
-- 🔴 **NAP incohérent** : 3 numéros sur le site (02 41 27 30 30 en en-tête, 06 08 42 37 21 en lien d'appel et dans le schema, 02 28 30 11 64 sur la page Fenêtres) ; adresse « 7 rue Vaucanson » sur Facebook et certains annuaires contre « 10 rue Vaucanson » ailleurs.
-- 🔴 Annuaires obsolètes ou négatifs : 123pages « probablement fermé définitivement », PagesJaunes 5/5 sur 17 avis datant de 2017–2020.
-- 🔴 Volume et récence des avis très faibles (≈9 avis Google ; 74 % des consommateurs ne regardent que les avis des 3 derniers mois — BrightLocal 2026).
-- ⚪ Fiche Google Business Profile à contrôler : propriétaire = nouvelle société ? statut « ouvert » ? catégorie principale (« Entreprise de fenêtres » / « Installateur de fenêtres ») ? horaires lun–sam 9h–18h ? photos récentes ?
-
-### 3.5 Autorité (3/10)
-- Peu de mentions tierces récentes ; aucune présence presse locale ou partenaire identifiée ; Facebook seulement.
-
-### 3.6 Conversion & mesure (4/10)
-- 🔴 En-tête : « 02 41 27 30 30 » → lien vers /contact/ (pas `tel:`).
-- 🔴 « Contactez-nous au 06 08 42 37 21 » → lien vers /contact/ (pas `tel:`).
-- 🔴 Page Fenêtres : « Contactez-nous au 02 28 30 11 64 » — numéro étranger à l'entreprise (indicatif 02 28 = Loire-Atlantique), probablement un copier-coller.
-- 🔴 0 formulaire sur les 17 pages services ; formulaire unique sur /contact/ avec 7 champs (prénom, nom, ville, téléphone, e-mail, type de projet, message).
-- 🟢 Promesse forte : « Devis gratuit, retour sous 48 h », showroom, 5 étapes d'accompagnement, Microsoft Clarity installé (enregistrements de sessions disponibles).
-- ⚪ GTM (GTM-T5QX9X4M) + Site Kit + CookieAdmin présents ; **à vérifier** : événements « clic tel », « envoi formulaire », Consent Mode v2, conversions importées dans Google Ads.
-
----
-
-## 4. Plan d'action priorisé (objectif : appels + devis)
-
-| # | Action | Levier | Impact | Effort | Délai | KPI |
-|---|---|---|---|---|---|---|
-| 1 | **Clarifier le RGE** : si la qualification n'est pas au nom d'OUVERTURE SYSTEM ANGERS, retirer immédiatement « Certifié RGE » (site + schema) ; lancer la demande Qualibat RGE pour la nouvelle société ; réafficher avec le n° de certificat une fois obtenue | Confiance / légal | Très fort | Faible | 24 h | Mention conforme |
-| 2 | **Numéro unique, cliquable partout** : choisir LE numéro (idéalement le fixe historique 02 41 27 30 30 s'il est actif, sinon le 06), `tel:` en en-tête + boutons, supprimer le 02 28 30 11 64, aligner schema/GBP/annuaires | Conversion / NAP | Très fort | Faible | 1 j | Clics tel |
-| 3 | **Mesure** : événements GTM `clic_tel`, `clic_mail`, `envoi_formulaire` → GA4 (conversions clés) ; vérifier Consent Mode v2 dans CookieAdmin ; suivi des appels (numéro de suivi ou « appels depuis GBP ») | Pilotage | Fort | Faible | 2 j | Base de référence |
-| 4 | **Formulaire court sur chaque page service** (4 champs : prénom, téléphone, commune, projet pré-rempli selon la page + photo facultative) + texte « Rappel sous 24 h ouvrées » | Conversion | Très fort | Moyen | 1 sem. | Demandes de devis |
-| 5 | **Barre d'action mobile fixe** : [📞 Appeler] [📝 Devis gratuit] (+ WhatsApp si l'équipe peut répondre) | Conversion | Fort | Faible | 2 j | Clics tel mobile |
-| 6 | **Page « Qui sommes-nous / la reprise »** : nouvelle direction (Sébastien Bretaud) depuis 2025, même adresse, même savoir-faire, équipe, ce qui est garanti (assurance décennale de la nouvelle société, SAV, clients de l'ancienne entité) → lien depuis l'accueil et la page SAV | Confiance / GEO | Fort | Faible | 1 sem. | Taux de contact, réponses IA |
-| 7 | **Campagne d'avis Google** : demander l'avis à chaque fin de chantier (SMS + QR code sur la facture et le PV de réception), répondre à tous ; objectif +6 à 10 avis/mois ; afficher la note réelle sur le site (widget à jour) | Local / confiance | Très fort | Faible | Démarre S1 | Avis/mois, note |
-| 8 | **Nettoyage local** : GBP (propriété, statut ouvert, catégories, horaires, photos, produits), PagesJaunes, Facebook (10 rue Vaucanson), 123pages (faire retirer « fermé »), Bing Places, Apple Business | Local / GEO | Fort | Faible | 2 sem. | Cohérence NAP |
-| 9 | **Réalisations en pages** : 1 page par chantier (commune, produit, matériau, avant/après, délai, fourchette, avis du client) ; 2 par mois minimum | SEO local / GEO / confiance | Fort | Moyen | 30–90 j | Trafic, leads |
-| 10 | **Pages « Prix »** : « Prix d'une fenêtre posée à Angers en 2026 », « Prix pergola bioclimatique », « Prix porte de garage », avec fourchettes réelles et facteurs de prix | SEO / GEO / conversion | Fort | Moyen | 30–60 j | Positions, leads |
-
-### Quick wins (≤ 30 jours) — techniques, pour le webmaster
-- Remplacer les liens `href="/contact/"` des numéros par `href="tel:+33241273030"` (ou le numéro retenu) dans l'en-tête Elementor et les CTA « Contactez-nous au… ».
-- Corriger « 02 28 30 11 64 » sur `/fenetres-sur-mesure-a-angers/`.
-- Widget « Formulaire » Elementor Pro en *template global*, inséré sous le hero et en fin de chaque page service ; champ caché « page d'origine ».
-- Section mobile fixe (Elementor : position fixe en bas, visible < 768 px).
-- Menu : liens vers les URLs finales (supprimer les redirections internes).
-- Retirer `/maintenance-temporaire/` du sitemap, rediriger les pages de pièces jointes.
-- Remplir les `alt` des 70 images (produit + matériau + commune).
-- Schema : `@type` `HomeAndConstructionBusiness`, `telephone` unique, `openingHours` « Mo-Sa 09:00-18:00 », `geo`, `areaServed` (communes), `sameAs` (Facebook, PagesJaunes, GBP) ; supprimer « RGE » tant que non prouvé.
-
-### Chantiers (30–90 jours)
-- Pages Réalisations (modèle Elementor unique + type de contenu dédié) et pages Prix.
-- Page « Dépannage / réparation volets roulants et portes de garage » (requêtes urgentes = appels).
-- Pages communes **seulement avec des réalisations réelles dans la commune** (pas de pages dupliquées qui ne changent que le nom de la ville).
-- Une fois le RGE obtenu : page « Aides 2026 : MaPrimeRénov', CEE, TVA réduite » avec le numéro de certificat.
-
-### Pistes innovantes (différenciantes à Angers)
-1. **Estimateur de budget en ligne** (« Votre fenêtre PVC posée : entre X et Y € ») avec demande de devis à la fin → aucun concurrent local ne le propose ; capte des leads plus qualifiés.
-2. **« Visio-devis »** : le client envoie photos/vidéo de ses fenêtres depuis son mobile, pré-chiffrage sous 48 h → reprend la promesse « vous ne pouvez pas vous déplacer ? » déjà présente.
-3. **Rendez-vous showroom réservable en ligne** (créneaux du lundi au samedi) : le showroom est un avantage concurrentiel peu exploité.
-4. **Baromètre local annuel** (« prix moyen d'un remplacement de fenêtres à Angers 2026 », à partir des devis réels anonymisés) → reprises presse locale (Ouest-France, Courrier de l'Ouest) et citations IA.
-5. **Vidéos courtes de pose** (YouTube Shorts + fiche Google) : une par chantier, 30 s → les mentions YouTube sont le signal le plus corrélé à la visibilité IA (Ahrefs 2026).
-
----
-
-## 5. Plan SEA (proposition)
-- **Prérequis** : actions 2 et 3 (numéro unique + mesure des conversions).
-- **Budget de test** : 600–1 000 €/mois pendant 3 mois.
-- **Structure** : campagne Search, mots-clés en exact et expression (« fenêtre pvc angers », « remplacement fenêtres angers », « volet roulant angers », « porte de garage angers », « pergola bioclimatique angers », « réparation volet roulant angers »), rayon 30 km autour du showroom, diffusion aux horaires d'ouverture pour les annonces d'appel.
-- **Composants** : appel (numéro unique), lieu (relié à la fiche Google), accroches « Showroom à Angers », « Devis sous 48 h », « Depuis 1997 ».
-- **Saisonnalité** : pergolas et stores au printemps ; fenêtres et portes d'entrée en automne et hiver.
-- **Conversions** : appels de plus de 60 s, formulaires, clics `tel:` sur mobile.
-- **Pas d'AI Max ni de Performance Max** avant 20–30 conversions par mois (cf. `knowledge/03-sea-2026.md`). Les CPC sont à valider dans le Planificateur de mots-clés : aucun chiffre français vérifié ici.
-- **Pas d'annonce « éligible MaPrimeRénov' »** sans certificat RGE valide.
-
----
-
-## 6. Pilotage (tableau mensuel)
-| KPI | Source | Cible M+3 |
+| # | Question | Pourquoi c'est bloquant |
 |---|---|---|
-| Appels (site + fiche Google) | GA4 `clic_tel` + statistiques GBP | Base S1 → +X % |
-| Demandes de devis | GA4 `envoi_formulaire` | Base S1 → +X % |
-| Taux de conversion du site | GA4 | ≥ 3–5 % (repère interne à confirmer) |
-| Avis Google | Fiche Google | +20 avis, note ≥ 4,6 |
-| Positions Maps sur 6 requêtes clés | Grille géo (Local Falcon / BrightLocal) | Top 3 sur Angers centre |
-| Citations IA | Relevé `tools/geo_probe.py` (clés API à réparer) ou tests manuels | Marque citée sur ≥ 3/15 prompts |
+| 1 | Avez-vous un certificat RGE (Qualibat ou autre) **au nom d'OUVERTURE SYSTEM ANGERS** ? Si oui, lequel et depuis quand ? | La mention « Certifié RGE » doit être prouvée (pratique commerciale trompeuse, art. L121-2 C. conso) ; c'est aussi le droit d'annoncer les aides. |
+| 2 | Quel est le lien avec l'ancienne société RENOV'FERMETURES : rachat du fonds, de la marque, location-gérance, simple reprise d'enseigne ? | Il conditionne le droit d'utiliser « depuis 1997 / 29 ans d'expérience » et ce qu'on peut dire publiquement. **Faire valider la formulation par l'expert-comptable ou l'avocat.** |
+| 3 | À qui appartiennent le 02 41 27 30 30 et le 02 28 30 11 64 ? Lequel est sur la fiche Google ? | Choisir le numéro unique (risque : la ligne fixe appartenait peut-être à l'ancienne société). |
+| 4 | Combien d'appels par semaine ? Combien sont manqués (sur chantier) ? Qui rappelle et quand ? | Les appels manqués sont souvent la première fuite chez un artisan, avant le site. |
+| 5 | Qui gère la fiche Google ? Est-elle au nom de la nouvelle société, marquée « ouverte » ? | C'est le premier canal d'appels pour un menuisier local. |
+| 6 | Carnet de commandes actuel (en semaines) ? Combien de chantiers par mois pouvez-vous absorber en plus ? | **La capacité plafonne le gain** (voir §5). |
+| 7 | Panier moyen HT, taux de signature des devis, produits les plus rentables ? | Paramètres du modèle de retour ; orientent vers les produits à pousser. |
+| 8 | Accès GA4, Search Console, GTM, fiche Google à partager ? | Base de référence pour mesurer. |
 
 ---
 
-## Annexes
-- Données brutes : `audits/renovfermetures.fr/crawl.json`, `resume.md`.
-- Concurrents crawlés : `audits/acb-portes-et-fenetres.fr/`, `audits/lesateliersmichel.fr/`.
-- Registre : recherche-entreprises.api.gouv.fr — 413 501 255 (RENOV'FERMETURES, 1997) ; 101 481 430 (OUVERTURE SYSTEM ANGERS, enseigne RENOV'FERMETURES, créée le 23/02/2025, gérant S. Bretaud).
-- RGE : jeu de données ADEME « Liste des entreprises RGE », 0 résultat pour les deux SIREN au 01/12/2026.
-- Sources marché : [PagesJaunes Rénov' Fermetures](https://www.pagesjaunes.fr/pros/08025997) · [Pappers](https://www.pappers.fr/entreprise/renovfermetures-413501255) · [123pages](https://www.123pages.fr/professionnels/AQoDQlReXEQ) · [Artizo](https://renov-fermetures.artizo.fr/) · [PagesJaunes fenêtres Angers](https://www.pagesjaunes.fr/annuaire/angers-49/fenetres) · [Epure Ouverture](https://epure-ouverture.fr/fenetre/) · [Lorenove Angers](https://www.fenetres-lorenove.fr/agence/angers) · [Fenêtrier de l'Anjou](https://www.decostory.fr/fenetrier-de-lanjou/) · [ACB](https://acb-portes-et-fenetres.fr/fenetres/) · [Fenêtres sur Loir](https://www.fenetres-sur-loir.fr/fenetres-angers/) · [PagesJaunes pergolas Angers](https://www.pagesjaunes.fr/annuaire/angers-49/pergola).
+## 2. Les blocages, par ordre de gravité
+
+| Gravité | Blocage | Preuve | Statut |
+|---|---|---|---|
+| 🔴 | « Certifié RGE » affiché sans certificat trouvé | ADEME : 0 résultat pour les deux SIREN | Vérifié ; certificat récent possible (Q1) |
+| 🔴 | Annuaires et web dominés par la liquidation de l'ancienne société (123pages « probablement fermé », Pappers, Societe.com) | Annuaires consultés | Vérifié. L'impact sur les réponses IA a été **observé une fois** (résumé de recherche), à confirmer par des tests répétés |
+| 🔴 | Numéro d'en-tête 02 41 27 30 30 non cliquable (lien vers /contact/) ; « Contactez-nous au 06 08… » non cliquable | Crawl | Vérifié |
+| 🔴 | 3 numéros différents sur le site, dont 02 28 30 11 64 uniquement sur la page Fenêtres | Crawl | Vérifié ; l'origine du 02 28 est **inconnue** (Q3) |
+| 🔴 | Aucun formulaire sur les pages produits ; un seul formulaire de 7 champs sur /contact/ | Crawl | Vérifié |
+| 🟠 | ≈ 9 avis Google (4,3/5) contre 74 à 336 chez les concurrents | Annuaires et sites tiers | **Fiabilité moyenne** (notes relayées ou affichées par les concurrents eux-mêmes) |
+| 🟠 | NAP incohérent : 10 contre 7 rue Vaucanson selon les sources | Annuaires | À confirmer sur chaque fiche |
+| 🟡 | Menu pointant vers des URLs redirigées ; `/maintenance-temporaire/` dans le sitemap ; page de pièce jointe indexable ; 47 images sans `alt` ; schema `Organization` générique | Crawl | Vérifié ; effet mineur sur les appels |
+
+---
+
+## 3. Plan d'action en 4 phases, avec décisions à chaque étape
+
+### Phase 1 — Arrêter les fuites (semaine 1, environ 1,5 j de travail)
+1. **RGE** : retirer la mention (site et schema) tant que le certificat de la nouvelle société n'est pas produit. Lancer la demande si nécessaire. Réafficher avec le numéro de certificat dès qu'il est obtenu.
+2. **« Depuis 1997 »** : garder ou reformuler selon la réponse Q2. Sans base juridique, préférer « l'équipe et le savoir-faire » à « l'entreprise depuis 1997 ».
+3. **Numéro unique** en lien `tel:` partout (en-tête, CTA, pied de page, schema). Supprimer les autres numéros. Aligner la fiche Google et PagesJaunes.
+4. **Mesure** : événements GTM `clic_tel` / `envoi_formulaire` → GA4 ; vérifier Consent Mode v2 dans CookieAdmin ; activer le suivi des appels de la fiche Google. Exploiter **Microsoft Clarity, déjà installé** : regarder 20 enregistrements mobiles pour voir où les visiteurs abandonnent.
+5. **Appels manqués** : renvoi d'appel ou SMS automatique « Nous sommes sur chantier, rappel avant 18 h » + rappel garanti le jour même. *Souvent le meilleur retour pour le moins d'effort chez un artisan ; à confirmer avec Q4.*
+
+### Phase 2 — Capter (semaines 2 à 4, environ 2 j)
+6. **Formulaire de 4 champs** (prénom, téléphone, commune, projet pré-rempli selon la page, photo facultative) sur chaque page produit. Modèle Elementor global avec champ caché « page d'origine ».
+7. **Barre d'action fixe sur mobile** : « Appeler » et « Devis gratuit ».
+8. **Fiche Google** : propriétaire, statut ouvert, catégorie principale « Installateur de fenêtres » (à comparer aux 3 premiers concurrents dans Maps), horaires du lundi au samedi de 9 h à 18 h, photos de chantiers récents, produits. **Nettoyer** PagesJaunes, Facebook, 123pages, Bing Places, Apple Business.
+9. **Avis** : SMS et QR code à la réception du chantier, réponse personnalisée à chaque avis. Objectif réaliste : **4 à 8 avis par mois**, à ajuster selon le nombre de chantiers.
+   - Le volume des concurrents (ACB 132, Komilfo 336) restera hors de portée avant 12 à 24 mois.
+   - En revanche, la **récence** est jouable tout de suite : 74 % des consommateurs ne lisent que les avis des 3 derniers mois (BrightLocal 2026), et la récence est passée au 11ᵉ rang des facteurs de classement local (Whitespark 2026).
+
+**Décision fin du mois 1** : le suivi des appels et formulaires fonctionne-t-il, et quelle est la base mesurée ? Si oui, lancer la phase 3 et le test Google Ads.
+
+### Phase 3 — Accélérer et prouver (mois 2 à 4)
+10. **Google Ads, test de 3 mois** à 600–1 000 €/mois :
+    - campagnes Search en exact et expression, rayon de 30 km, composants d'appel et de lieu ;
+    - conversions : appels de plus de 60 s et formulaires ;
+    - **budget modulé selon le carnet de commandes** : réduit au-delà de 8 semaines de travail, augmenté en dessous de 4.
+11. **Réalisations en pages** : 2 par mois (commune, produit, avant/après, délai, fourchette de prix, avis du client).
+12. **Pages prix** : fenêtre posée, porte de garage, pergola bioclimatique, avec les vraies fourchettes de l'entreprise.
+
+**Décision fin du mois 4** : un client signé via Google Ads coûte-t-il moins de 20 % de la marge d'un chantier ? Si oui, on garde ou on augmente le budget. Sinon, on arrête ou on restructure.
+
+### Phase 4 — Se différencier (mois 3 à 9) : ce que les concurrents n'ont pas
+13. **Spécialiste des fenêtres en secteur protégé à Angers.**
+    - Le Site patrimonial remarquable d'Angers a été approuvé le 31/01/2019 et son PSMV le 16/10/2024. Tout changement de menuiserie y exige une déclaration préalable et l'avis de l'Architecte des Bâtiments de France, avec 2 mois d'instruction (sources : UDAP 49, ministère de la Culture).
+    - Offre « nous montons votre déclaration préalable et le dossier ABF » + page experte (règles, matériaux acceptés, délais, réalisations en centre ancien).
+    - Les réalisations du site vont déjà dans ce sens : fenêtre PVC stylisée années 1930, fenêtres bois.
+    - *Pourquoi c'est défendable* : il faut un savoir-faire réel, les paniers sont élevés, la concurrence est faible sur ce créneau, et le sujet est très « citable » par les IA.
+    - *À valider* : l'équipe doit avoir les produits adaptés (bois, profils fins) et l'envie de le faire.
+14. **Transparence des prix** : estimateur de budget en fin de page produit (fourchette, puis devis). Aucun des concurrents dont j'ai vérifié la page fenêtres n'affiche de prix. *Facile à copier : c'est un avantage de 6 à 12 mois, pas un avantage durable.*
+15. **Rendez-vous showroom réservable en ligne**, avec le gérant visible (photo, vidéo de présentation). Le showroom est un avantage physique que les réseaux nationaux ont aussi, mais pas les petits poseurs.
+
+*Retirés de la v1 car trop faibles pour un acteur de cette taille* : baromètre de prix pour la presse (peu de chances d'être repris), pages par commune (risque de pages « doorway » si elles ne s'appuient pas sur des chantiers réels), argument « 167 et 201 URLs chez les concurrents » (le volume de pages n'est pas une cause de performance).
+
+---
+
+## 4. La vraie différence avec les concurrents, une fois tout en place
+
+| Dimension | Aujourd'hui | Après les phases 1 à 3 | Après la phase 4 |
+|---|---|---|---|
+| Parcours d'appel et de devis | En retard (ACB a déjà des formulaires sur ses pages) | **À égalité** | À égalité |
+| Avis | Très en retard (9 contre 74 à 336) | **Toujours en retard en volume** (≈ 30–50 à 6 mois), compétitif en récence | Compétitif en récence |
+| Confiance (RGE, entreprise) | Fragile | Assainie (si Q1 et Q2 sont clarifiées) | Assainie |
+| Différenciation | Faible (« sur-mesure, local, depuis 1997 », ce que tous disent) | Faible | **Réelle sur 2 créneaux** : secteur protégé et transparence des prix |
+
+**Lecture honnête** : les phases 1 à 3 **rattrapent un retard**, elles ne créent pas d'avantage. Seule la phase 4 différencie, et seul le créneau « secteur protégé » est difficile à copier.
+
+---
+
+## 5. Retour estimé, avec hypothèses explicites
+
+**Formule** (à recalculer avec les vraies données) : `CA additionnel = leads additionnels × part qualifiée × taux de signature × panier moyen HT`
+
+Gain mensuel à M+6, toutes actions en place. *Toutes les valeurs sont des hypothèses, pas des mesures.*
+
+| Levier (leads additionnels par mois) | Pessimiste | Médian | Optimiste |
+|---|---|---|---|
+| Conversion du site (tel cliquable, formulaires, barre mobile) | +2 | +5 | +10 |
+| Appels manqués récupérés | +1 | +2 | +4 |
+| Fiche Google (avis, photos, NAP) | +2 | +4 | +8 |
+| Contenus (réalisations, prix), encore en montée à 6 mois | 0 | +2 | +4 |
+| Google Ads 800 €/mois (coût par lead supposé 130 / 80 / 50 €) | +6 | +10 | +16 |
+| **Total leads additionnels / mois** | **+11** | **+23** | **+42** |
+| Part qualifiée (zone, budget, projet réel) | 50 % | 60 % | 70 % |
+| Taux de signature | 20 % | 25 % | 30 % |
+| **Chantiers additionnels / mois** | **≈ 1** | **≈ 3,5** | **≈ 9** |
+| Panier moyen HT | 3 500 € | 4 500 € | 5 500 € |
+| **CA additionnel / an** | **≈ 45 k€** | **≈ 185 k€** | **≈ 580 k€ (plafonné par la capacité)** |
+
+**Coûts** :
+- Google Ads : 7,2 à 12 k€/an, plus le temps de gestion.
+- Développement des phases 1 et 2 : environ 3,5 jours (réalisable par le prestataire actuel du site, Micka-Labs, crédité en pied de page).
+- Phase 3 : environ 0,5 j par mois de contenus.
+- Phase 4 : 3 à 6 jours.
+
+**Lecture** :
+- **Pessimiste** : au mieux à l'équilibre sur Google Ads, positif sur le reste. Les actions des phases 1 et 2 sont rentables même dans ce cas, car presque gratuites.
+- **Médian** : environ +40 % par rapport au dernier CA publié de l'ancienne société (438 k€ en 2018, seule référence disponible). C'est **probablement au-delà de la capacité** d'une équipe de 3 à 5 personnes (tranche d'effectif de l'ancienne société).
+- **Conséquence** : le vrai levier n'est pas « plus de leads » mais **mieux choisir ses chantiers**. Une fois le carnet rempli, il faut orienter vers les paniers et marges élevés (secteur protégé, pergolas, aluminium) et répondre plus vite, plutôt qu'acheter du volume.
+- **Variable la plus incertaine** : le trafic actuel du site. Une semaine de données GA4 réduit l'incertitude plus que n'importe quelle analyse supplémentaire.
+
+---
+
+## 6. Limites de cette analyse
+1. Pas d'accès à GA4, Search Console, fiche Google ni volumes de mots-clés (pas d'outil Semrush ou Ahrefs dans l'environnement) : les priorités reposent sur des constats qualitatifs.
+2. Les notes des concurrents viennent d'annuaires ou de leurs propres sites : elles servent d'ordre de grandeur, pas de mesure.
+3. L'association « IA = liquidation » a été observée sur un seul test. L'outil de relevé GEO automatisé ne fonctionne pas tant que les clés API OpenAI et Perplexity ne sont pas valides.
+4. Les aspects juridiques (RGE, lien avec l'ancienne société, communication sur la reprise) sont des **signaux de risque**, pas un avis juridique : ils doivent être validés par un professionnel.
+5. Le modèle de retour repose sur des hypothèses de taux de transformation non mesurées pour cette entreprise.
+6. La v1 attribuait un score de 49/100 issu d'une grille interne : il a été retiré car il donnait une fausse impression de précision.
+
+---
+
+## 7. Pilotage
+| KPI | Source | Fréquence | Seuil de décision |
+|---|---|---|---|
+| Appels (site + fiche Google) et appels manqués | GA4, GBP, opérateur | Hebdomadaire | Base au mois 1 |
+| Demandes de devis | GA4 `envoi_formulaire` | Hebdomadaire | Base au mois 1 |
+| Coût par chantier signé via Google Ads | Ads + CRM simple (tableur) | Mensuelle | < 20 % de la marge d'un chantier |
+| Avis Google (nombre et nombre sur les 90 derniers jours) | Fiche Google | Mensuelle | ≥ 4 par mois |
+| Carnet de commandes (semaines) | Gérant | Mensuelle | Pilote le budget Google Ads |
+| Citations IA (15 prompts × 3 runs) | `tools/geo_probe.py` ou tests manuels | Trimestrielle | Disparition de « liquidation » dans les réponses |
+
+## Annexes et sources
+- Données : `crawl.json`, `resume.md` (crawl corrigé : 19 pages uniques, 0 titre dupliqué, 47 images sans `alt`).
+- Registre : [annuaire-entreprises 413 501 255](https://annuaire-entreprises.data.gouv.fr/entreprise/renov-fermetures-renov-fermetures-413501255) · [Pappers](https://www.pappers.fr/entreprise/renovfermetures-413501255) · [Societe.com](https://www.societe.com/societe/renov-fermetures-413501255.html) · recherche-entreprises.api.gouv.fr (101 481 430).
+- RGE : jeu de données ADEME « Liste des entreprises RGE » (data.ademe.fr), requête par SIREN le 01/12/2026.
+- Secteur protégé : [UDAP du Maine-et-Loire](https://www.culture.gouv.fr/regions/drac-pays-de-la-loire/la-direction-regionale-des-affaires-culturelles-drac-des-pays-de-la-loire/pole-patrimoines-architecture-et-espaces-proteges-drac-pays-de-la-loire/udap-unites-departementales-de-l-architecture-et-du-patrimoine-des-pays-de-la-loire/udap-du-maine-et-loire) · [FAQ UDAP 49](https://www.culture.gouv.fr/regions/drac-pays-de-la-loire/la-direction-regionale-des-affaires-culturelles-drac-des-pays-de-la-loire/pole-patrimoines-architecture-et-espaces-proteges-drac-pays-de-la-loire/udap-unites-departementales-de-l-architecture-et-du-patrimoine-des-pays-de-la-loire/udap-du-maine-et-loire/questions-recurrentes) · [FAQ travaux en site protégé](https://www.culture.gouv.fr/catalogue-des-demarches-et-subventions/mes-travaux-en-site-protege/foire-aux-questions).
+- Marché : [PagesJaunes fenêtres Angers](https://www.pagesjaunes.fr/annuaire/angers-49/fenetres) · [ACB](https://acb-portes-et-fenetres.fr/fenetres/) · [Epure Ouverture](https://epure-ouverture.fr/fenetre/) · [Lorenove Angers](https://www.fenetres-lorenove.fr/agence/angers) · [Fenêtrier de l'Anjou](https://www.decostory.fr/fenetrier-de-lanjou/) · [123pages](https://www.123pages.fr/professionnels/AQoDQlReXEQ).
+- Références méthodo : `knowledge/04-seo-local-2026.md` (BrightLocal 2026, Whitespark 2026), `knowledge/03-sea-2026.md`.

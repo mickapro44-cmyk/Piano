@@ -127,7 +127,7 @@ def analyse_page(url, html):
 
 def crawl(start, max_pages):
     host = urlparse(start).netloc.replace("www.", "")
-    seen, queue, pages = set(), deque([(start, 0)]), []
+    seen, finals, queue, pages = set(), set(), deque([(start, 0)]), []
     while queue and len(pages) < max_pages:
         url, depth = queue.popleft()
         if url in seen:
@@ -137,9 +137,16 @@ def crawl(start, max_pages):
         if isinstance(r, Exception):
             pages.append({"url": url, "erreur": str(r)[:200]})
             continue
+        final = r.url.rstrip("/")
         entry = {"url": url, "url_finale": r.url, "statut": r.status_code, "temps_s": dt,
                  "redirections": len(r.history), "profondeur": depth,
                  "x_robots_tag": r.headers.get("X-Robots-Tag", "")}
+        if final in finals:
+            # Redirection interne vers une page déjà analysée : on la signale sans la recompter
+            entry["doublon_de"] = r.url
+            pages.append(entry)
+            continue
+        finals.add(final)
         if r.status_code == 200 and "html" in r.headers.get("Content-Type", ""):
             info = analyse_page(r.url, r.text)
             for l in info.pop("_links"):
